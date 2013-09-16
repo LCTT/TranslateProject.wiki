@@ -1,6 +1,3 @@
-LCTT分为几个部分
--------------------------------
-
 ###选题
 
 负责选择合适的内容，并将原文转换为markdown格式，提交到LCTT的[TranslateProject](https://github.com/LCTT/TranslateProject) 库中。
