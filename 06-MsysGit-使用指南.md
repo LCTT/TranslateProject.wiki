@@ -50,7 +50,7 @@ LCTT Git仓库地址：https://github.com/LCTT/TranslateProject.git
 
 当我们移动文章后，使用**Git GUI**的重新扫描就能看到如下效果：
 
-![](http://d.hiphotos.bdimg.com/album/s%3D1100%3Bq%3D90/sign=ebf92799013b5bb5bad724ff06e3ee48/1ad5ad6eddc451da42062ad9b4fd5266d016320b.jpg)
+![](http://a.hiphotos.bdimg.com/album/s%3D1100%3Bq%3D90/sign=1cd9216236a85edffe8cfa2279643252/b999a9014c086e06bd7d777900087bf40ad1cb2f.jpg)
 
 我们做的改动已经被识别出来了，接下来点击**缓存改动**，如图：  
 
@@ -66,7 +66,9 @@ LCTT Git仓库地址：https://github.com/LCTT/TranslateProject.git
 
 ###命令行模式
 
-命令行模式相对就会简单一些只要熟记那些命令就可以了。
+命令行模式相对就会简单一些只要熟记那些命令就可以了。  
+
+从桌面或开始菜单打开**Git Bash**，Git Bash是模拟linux终端的软件，熟悉命令的可以用这个操作Git。
 
 以下是用windows下的git shell操作的。
 
