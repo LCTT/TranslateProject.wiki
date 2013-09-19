@@ -1,5 +1,3 @@
-
-
 <pre>
 Msysgit是Git版本控制系统在Windows下的版本.  
 为什么使用Msysgit而不是官方的Git：  
@@ -42,7 +40,7 @@ LCTT Git仓库地址：https://github.com/LCTT/TranslateProject.git
 
 ![](http://g.hiphotos.bdimg.com/album/s%3D1100%3Bq%3D90/sign=6efd79c4a5efce1bee2bcccb9f61c8af/8718367adab44aedd06184d6b11c8701a18bfbd1.jpg)
 
-到此只剩下上传了，笔者第一次用的时候出了不少问题，各位也要注意，尽量避免出错。
+> 到此只剩下上传了，笔者第一次用的时候出了不少问题，各位也要注意，尽量避免出错。
 
 根据LCTT的WIKI知道，翻译完成的需要移动到translate目录下等待校对，那么，接下来看看是怎么做的。
 
@@ -66,50 +64,10 @@ LCTT Git仓库地址：https://github.com/LCTT/TranslateProject.git
 
 里面的设置保持默认就好，点击**上传**，在上传过程中会要求你输入Github的用户名和密码，按提示操作即可完成上传，可以在网页上看到操作是否成功。
 
-###命令行模式
-
-命令行模式相对就会简单一些只要熟记那些命令就可以了。
-
-* 下载git仓库：
-> $ git clone https://github.com/LCTT/TranslateProject.git
-
-* 设置username和email，因为github每次commit都会记录它们：
-> $ git config --global user.name "your name"  
-> $ git config --global user.email "your_email@youremail.com"
-
-* 移动文章到translate目录：
-> $ cp source/wenzhang.md translate/  
-> $ mv source/wenzhang.md translate/  
-<pre>第一条是复制，第二条是移动，演示用cp，实际环境中还是用mv较好。  
-因为能有效防止source目录因文章过多而变的混乱。  
-当然，你也可以手动移动或复制。
-</pre>
-
-* 提交和上传  
-
-  > 首先需要到translate目录里add一下文章  
-> $ cd translate\  
-> $ git add A Visual History Of The Last 20 Years Of Open Source Code.md  
-> 然后commit  
-> $ git commit -m "translated"  
-<pre>注意 -   "translated" 可以替换为其他文字描述来表示你已经翻译完成</pre>
-
-  >上传到GitHub  
-> $ git push origin master  
-> 此命令会将本地仓库推送到远程服务器  
-> 如果产生了如下错误：  
-<pre>
-To git@github.com:lzjun/test.git  
-! [rejected] master -> master (non-fast-forward)  
-error: failed to push some refs to 'git@github.com:lzjun/test.git'  
-To prevent you from losing history, non-fast-forward updates were rejected  
-Merge the remote changes (e.g. 'git pull') before pushing again. See the  
-'Note about fast-forwards' section of 'git push --help' for details.  </pre>  
-> 可以先同步一下代码：  
-> $ git pull  
-
 至此，教程结束！  
+
 初稿：[Vito][]   
+
 欢迎各位一起完善本篇指南，帮助更多人来学习和使用git。  
 
 [Vito]:http://vitoinworld.farbox.com/
