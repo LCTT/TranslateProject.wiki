@@ -12,7 +12,7 @@ Fork和PR是GitHub上的经典用法，应该去了解和掌握。
 
 ![](http://f.hiphotos.bdimg.com/album/s%3D1100%3Bq%3D90/sign=c30853f43887e9504617f76d20086832/d1160924ab18972ba10f5cfde4cd7b899e510acb.jpg)
 
-如上图所示，我们点击**“Fork”**按钮，接下来会让你选择Fork到哪。
+如上图所示，我们点击**"Fork"**按钮，接下来会让你选择Fork到哪。
 
 ![](http://g.hiphotos.bdimg.com/album/s%3D1100%3Bq%3D90/sign=f8702231aeaf2eddd0f14de8bd203a98/79f0f736afc37931842cda1ee9c4b74543a91144.jpg)
 
