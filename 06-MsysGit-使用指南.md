@@ -14,15 +14,15 @@ Msysgit是Git版本控制系统在Windows下的版本.
 
 ###图形模式
 
-安装完成后，在开始菜单里打开**Git GUI**，你将会看到如图所示的界面：
+安装完成后，在开始菜单里打开 **Git GUI** ，你将会看到如图所示的界面：
 
 ![](http://g.hiphotos.bdimg.com/album/s%3D1100%3Bq%3D90/sign=2b628e37e7dde711e3d247f797dff56a/3812b31bb051f81978183d78d8b44aed2e73e7c7.jpg)
 
-因为我们要使用LCTT的Git仓库，所以，这里选择**克隆已有版本库**。单击后会出现如图所示的界面：
+因为我们要使用LCTT的Git仓库，所以，这里选择 **克隆已有版本库** 。单击后会出现如图所示的界面：
   
 ![](http://e.hiphotos.bdimg.com/album/s%3D1100%3Bq%3D90/sign=fecefed1552c11dfdad1bb22531759a1/9d82d158ccbf6c811c1d15dabe3eb13533fa40dd.jpg)
 
-在这里我们需要把LCTT的仓库地址填入**source location**，然后在**target directory**里填入本地存放路径。
+在这里我们需要把LCTT的仓库地址填入 **source location** ，然后在 **target directory** 里填入本地存放路径。
 
 <pre>
 LCTT Git仓库地址：https://github.com/LCTT/TranslateProject.git
@@ -46,29 +46,29 @@ LCTT Git仓库地址：https://github.com/LCTT/TranslateProject.git
 
 当你移动后，记得点击界面上的**重新扫描**。
 
-假设我们现在要翻译`A Visual History Of The Last 20 Years Of Open Source Code`，那么，就需要我们去移动文章，再用**Git GUI**上传。
+假设我们现在要翻译`A Visual History Of The Last 20 Years Of Open Source Code`，那么，就需要我们去移动文章，再用 **Git GUI** 上传。
 
-当我们移动文章后，使用**Git GUI**的重新扫描就能看到如下效果：
+当我们移动文章后，使用 **Git GUI** 的重新扫描就能看到如下效果：
 
 ![](http://a.hiphotos.bdimg.com/album/s%3D1100%3Bq%3D90/sign=1cd9216236a85edffe8cfa2279643252/b999a9014c086e06bd7d777900087bf40ad1cb2f.jpg)
 
-我们做的改动已经被识别出来了，接下来点击**缓存改动**，如图：  
+我们做的改动已经被识别出来了，接下来点击 **缓存改动** ，如图：  
 
 ![](http://f.hiphotos.bdimg.com/album/s%3D1100%3Bq%3D90/sign=1d9de334adc3793179688228dbf48c34/a2cc7cd98d1001e95c6c353dba0e7bec54e797ab.jpg)
 
 这时候就要提交了，在提交描述中可以写`翻译完成`或者其他能表示你已经翻译完成的文字描述即可。
 
-提交后，接着点击**上传**：
+提交后，接着点击 **上传** ：
 
 ![](http://c.hiphotos.bdimg.com/album/s%3D1100%3Bq%3D90/sign=5552720bcb3d70cf48faae0cc8ecea71/9922720e0cf3d7ca51a71f44f01fbe096b63a9aa.jpg)
 
-里面的设置保持默认就好，点击**上传**，在上传过程中会要求你输入Github的用户名和密码，按提示操作即可完成上传，可以在网页上看到操作是否成功。
+里面的设置保持默认就好，点击 **上传** ，在上传过程中会要求你输入Github的用户名和密码，按提示操作即可完成上传，可以在网页上看到操作是否成功。
 
 ###命令行模式
 
 命令行模式相对就会简单一些只要熟记那些命令就可以了。  
 
-从桌面或开始菜单打开**Git Bash**，Git Bash是模拟linux终端的软件，熟悉命令的可以用这个操作Git。
+从桌面或开始菜单打开 **Git Bash** ，Git Bash是模拟linux终端的软件，熟悉命令的可以用这个操作Git。
 
 以下是用windows下的git shell操作的。
 
