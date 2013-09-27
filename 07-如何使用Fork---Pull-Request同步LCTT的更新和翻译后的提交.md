@@ -51,7 +51,7 @@ LCTT更新后，我们改如何同步？
 
 ![](http://a.hiphotos.bdimg.com/album/s%3D1100%3Bq%3D90/sign=2078bc07b8a1cd1101b676218922f38d/f31fbe096b63f624b3c461348544ebf81a4ca368.jpg)
 
-在点击后出现的界面里保持默认设置不变再次点击**“上传”**。
+在点击后出现的界面里保持默认设置不变再次点击 **“上传”** 。
 
 ![](http://c.hiphotos.bdimg.com/album/s%3D1100%3Bq%3D90/sign=861433d88fb1cb133a693812ed646d3f/4d086e061d950a7bb0b416f308d162d9f2d3c900.jpg)
 
