@@ -6,7 +6,7 @@ Fork和PR是GitHub上的经典用法，应该去了解和掌握。
 
 这篇教程主要教大家如何用GUI工具来完成这些操作（这是对于初学者和不喜欢命令行的），也欢迎各位高手指正和改进，让更多的人更容易完成操作。
 
-##Fork + 同步
+##Fork  
 
 首先，我们去[LCTT项目][1]把仓库Fork到自己的仓库里。  
 
@@ -21,6 +21,8 @@ Fork和PR是GitHub上的经典用法，应该去了解和掌握。
 LCTT更新后，我们改如何同步？  
 我们会用到wiki里提到过的Msysgit工具，不知道在哪下载或怎么使用的[看这里][2]。  
 
+###为LCTT仓库添加别名
+
 打开Git GUI，点击 **“远端（remote）”** --> **“Add”** 。  
 
 ![](http://g.hiphotos.bdimg.com/album/s%3D1100%3Bq%3D90/sign=55b8e921cdfc1e17f9bf88307aa0cd72/55e736d12f2eb9388d4124c5d7628535e5dd6fdc.jpg)
@@ -32,6 +34,8 @@ LCTT更新后，我们改如何同步？
 如果成功，将看到以下提示。
 
 ![](http://c.hiphotos.bdimg.com/album/s%3D1100%3Bq%3D90/sign=2d9a8223ba99a9013f355f372da5310a/35a85edf8db1cb137bfe6224df54564e92584b75.jpg)
+
+###将LCTT与本地master合并
 
 因为我们保持的是默认设置，所以当我们点击Add后，会自动Fetch获取LCTT最新版到本地，现在需要将Fetch后的合并到自己master。
 
@@ -46,6 +50,8 @@ LCTT更新后，我们改如何同步？
 成功后可以看到如下提示。
 
 ![](http://f.hiphotos.bdimg.com/album/s%3D1100%3Bq%3D90/sign=7e2124530b23dd542573a369e13988af/0b7b02087bf40ad1d7eb9fd4552c11dfa9eccefe.jpg)
+
+###上传到自己的Fork
 
 接下来要做的就是把我们合并后的上传到自己的仓库里，这里的操作就跟上传翻译后的文章类似，点击Git GUI主界面里的 **“上传”** 。
 
