@@ -1,4 +1,3 @@
-
 本篇主要介绍在命令行下如何使用 **git** ，所以， **fork** 和 **pull request** 还不会的同学请参考[07 如何使用Fork Pull Request同步LCTT的更新和翻译后的提交][1]。
 
 **安装git**
@@ -31,13 +30,14 @@
 
 > LCTT是别名，别名可以任意
 
-**获取LCTT的更新**
+**获取LCTT的更新与合并**
 
 	$ git fetch LCTT
-
-**合并到本地**
-
 	$ git merge LCTT/master
+    或
+    $ git pull LCTT master
+
+> 这两种方式是等价的
 
 **上传到自己的仓库**
 
