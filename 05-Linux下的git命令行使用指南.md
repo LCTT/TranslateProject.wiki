@@ -1,5 +1,4 @@
 
-
 本篇主要介绍在命令行下如何使用 **git** ，所以， **fork** 和 **pull request** 还不会的同学请参考[07 如何使用Fork Pull Request同步LCTT的更新和翻译后的提交][1]。
 
 **安装git**
@@ -56,7 +55,7 @@
 
 > 进入source目录
 
-	$ cd TranslateProject/source/
+	$ cd TranslateProject/sources/
 
 > 添加要提交的或已改变的文章
 
@@ -73,16 +72,16 @@
 > 翻译完成需要将文章从source目录移动到translated目录
 
 	$ cd TranslateProject/
-	$ mv source/filename translated/
+	$ mv sources/filename translated/
 	或
 	$ cp source/filename translated/
-	$ rm -fr source/filename
+	$ rm -fr sources/filename
 
 这里有两种提交方式可选
 
 > 分别提交
 
-	$ cd TranslateProject/source/
+	$ cd TranslateProject/sources/
 	$ git add filename   #使用tab补全即可
 	$ git commit -m "delete"
 	$ git push origin master
