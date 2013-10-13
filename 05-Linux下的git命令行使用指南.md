@@ -1,6 +1,3 @@
-Linux下的git命令行使用指南
-------
-
 本篇主要介绍在命令行下如何使用 **git** ，所以， **fork** 和 **pull request** 还不会的同学请参考[07 如何使用Fork Pull Request同步LCTT的更新和翻译后的提交][1]。
 
 **安装git**
