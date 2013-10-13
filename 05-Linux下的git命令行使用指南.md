@@ -1,3 +1,6 @@
+Linux下的git命令行使用指南
+------
+
 本篇主要介绍在命令行下如何使用 **git** ，所以， **fork** 和 **pull request** 还不会的同学请参考[07 如何使用Fork Pull Request同步LCTT的更新和翻译后的提交][1]。
 
 **安装git**
@@ -12,7 +15,7 @@
 
 **配置用户名和邮箱**
 
-	$ git config --gobal user.name "yourname"
+	$ git config --global user.name "yourname"
 	$ git config --global user.email "youremail"
 
 > --global是全局配置
@@ -32,12 +35,7 @@
 
 **获取LCTT的更新与合并**
 
-	$ git fetch LCTT
-	$ git merge LCTT/master
-    或
-    $ git pull LCTT master
-
-> 这两种方式是等价的
+	$ git pull LCTT master
 
 **上传到自己的仓库**
 
@@ -53,18 +51,13 @@
 
 可以在文章开头署名以示文章正在由你翻译，之后需要提交到仓库
 
-> 进入source目录
+> 进入TranslateProject目录
 
-	$ cd TranslateProject/sources/
-
-> 添加要提交的或已改变的文章
-
-
-	$ git add filename 
+	$ cd TranslateProject/
 
 > 提交
 
-	$ git commit -m "translating"  #"translating"可以是其他表示你正在翻译的说明，如"翻译中"
+	$ git commit -am "translating"  #"translating"可以是其他表示你正在翻译的说明，如"翻译中"
 	$ git push origin master
 
 **翻译完成**
@@ -72,30 +65,16 @@
 > 翻译完成需要将文章从source目录移动到translated目录
 
 	$ cd TranslateProject/
-	$ mv sources/filename translated/
+	$ mv source/filename translated/
 	或
 	$ cp source/filename translated/
-	$ rm -fr sources/filename
+	$ rm -fr source/filename
 
-这里有两种提交方式可选
+> 推送到自己的仓库
 
-> 分别提交
-
-	$ cd TranslateProject/sources/
-	$ git add filename   #使用tab补全即可
-	$ git commit -m "delete"
-	$ git push origin master
-	$ cd TranslateProject/translated/
-	$ git add filename
-	$ git commit -m "translated"
-	$ git push origin master
-
-> 合并提交  
-
-	$ cd TranslateProject/
-	$ git add -A  #add -A 表示添加所有已改变的
-	$ git commit -m "translated"
-	$ git push origin master
+    $ cd TranslateProject/
+    $ git commit -am "translated"
+    $ git push origin master
 
 到此命令行的操作结束，接下来去网页上pull request吧！
 
