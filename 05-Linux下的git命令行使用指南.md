@@ -1,4 +1,4 @@
-本篇主要介绍在命令行下如何使用 **git** ，所以， **fork** 和 **pull request** 还不会的同学请参考[07 如何使用Fork Pull Request同步LCTT的更新和翻译后的提交][1]。
+本篇主要介绍在命令行下如何使用 **git** ，所以， **fork** 和 **pull request** 还不会的同学请参考[07 图形化操作指南][1]。
 
 **安装git**
 
@@ -86,5 +86,5 @@
 
 初稿：[Vito][2]
 
-[1]:https://github.com/LCTT/TranslateProject/wiki/07-%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8Fork---Pull-Request%E5%90%8C%E6%AD%A5LCTT%E7%9A%84%E6%9B%B4%E6%96%B0%E5%92%8C%E7%BF%BB%E8%AF%91%E5%90%8E%E7%9A%84%E6%8F%90%E4%BA%A4
+[1]:https://github.com/LCTT/TranslateProject/wiki/07-%E5%9B%BE%E5%BD%A2%E5%8C%96%E6%93%8D%E4%BD%9C%E6%8C%87%E5%8D%97
 [2]:http://vitoinworld.farbox.com/
