@@ -56,6 +56,11 @@
 
 	$ git commit -am "translating"  #"translating"可以是其他表示你正在翻译的说明，如"翻译中"
 	$ git push origin master
+	或
+	$ git add filename
+	$ git commit -m "translating" 
+	$ git push origin master
+> 建议选择第二个方式提交
 
 **翻译完成**
 
