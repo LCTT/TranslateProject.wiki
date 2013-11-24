@@ -1,12 +1,13 @@
-本篇主要介绍在命令行下如何使用 **git** ，所以， **fork** 和 **pull request** 还不会的同学请参考[07 图形化操作指南][1]。
+本篇主要介绍在命令行(linux 或者 Git Bash)下如何使用 **git** ，所以， **fork** 和 **pull request** 还不会以及使用**windows**的同学请参考[07 图形化操作指南][1]。
 
 **安装git**
 
-基于RHEL的使用以下命令：
+基于RHEL/Centos/Fedore的使用以下命令：
 
-	$ yum -y install git
+	$su root
+	# yum -y install git
 
-基于Debian的使用以下命令：
+基于Debian/Ubuntu的使用以下命令：
 
 	$ sudo apt-get install git
 
@@ -17,13 +18,33 @@
 
 > --global是全局配置
 
+> 最好与github注册邮箱保持一致
+
 **clone仓库到本地**
 
+http clone url：
+
 	$ git clone https://github.com/yourname/TranslateProject.git
+
+ssh clone url:
+
+	$ git clone git@github.com:yourname/TranslateProject.git
+
+
+> ssh 比 http模式更加安全和快速，但ssh需要配置SSH-key
+
+>	[生成和配置SSH-key][3]
+
+>克隆的url 来自下图红圈位置
+> ![](http://a.hiphotos.bdimg.com/album/s%3D1100%3Bq%3D90/sign=3b5a6cc260d9f2d3241120ee99dcb162/d009b3de9c82d1588c110a92820a19d8bc3e4205.jpg)
+
+
 
 **为LCTT添加别名**
 
 > 这一步需要进入TranslateProject目录
+
+> Git Bash提示将会变色，linux命令行下没有变化
 
 	$ cd TranslateProject/
 	$ git remote add LCTT https://github.com/LCTT/TranslateProject.git  
@@ -34,11 +55,15 @@
 
 	$ git pull LCTT master
 
+> PS：克隆完后，所使用的url，系统会自动别名为origin，所以origin就是你的克隆url
+
 **上传到自己的仓库**
 
 	$ git push origin master
 
 > 输完这条命令后会提示你输入用户名和密码，只要输入相应的用户名和密码即可
+
+
 
 ###修改文章后的操作
 
@@ -84,7 +109,10 @@
 
 后期我会整理一些git命令发上来，敬请期待！
 
-初稿：[Vito][2]
+初稿：[Vito][2] 
+修改：[Vic___][4]
 
 [1]:https://github.com/LCTT/TranslateProject/wiki/07-%E5%9B%BE%E5%BD%A2%E5%8C%96%E6%93%8D%E4%BD%9C%E6%8C%87%E5%8D%97
 [2]:http://vitoinworld.farbox.com/
+[3]:https://help.github.com/articles/generating-ssh-keys
+[4]:http://www.vicyu.net/
