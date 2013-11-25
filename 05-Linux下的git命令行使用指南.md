@@ -37,7 +37,7 @@ ssh clone url:
 
 >	[生成和配置SSH-key][3]
 
->克隆的url 来自下图红圈位置
+>克隆的url 来自fork完成后，自己的TranslateProject中，下图红圈位置
 > ![](http://a.hiphotos.bdimg.com/album/s%3D1100%3Bq%3D90/sign=3b5a6cc260d9f2d3241120ee99dcb162/d009b3de9c82d1588c110a92820a19d8bc3e4205.jpg)
 
 
