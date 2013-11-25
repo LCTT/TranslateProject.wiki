@@ -22,6 +22,8 @@
 
 **clone仓库到本地**
 
+>  clone到本地前请先确认 已经**fork**主项目 
+
 http clone url：
 
 	$ git clone https://github.com/yourname/TranslateProject.git
