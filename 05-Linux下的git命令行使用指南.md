@@ -77,14 +77,14 @@ ssh clone url:
 
 > 进入TranslateProject目录
 
-	$ cd TranslateProject/
+	$ cd TranslateProject/ #不管是对版本库做什么操作一定要先进入版本库的目录
 
 > 提交
 
 	$ git commit -am "translating"  #"translating"可以是其他表示你正在翻译的说明，如"翻译中"
 	$ git push origin master
 	或
-	$ git add filename
+	$ git add filename #注意：一定要进入TranslateProject目录后再做此操作
 	$ git commit -m "translating" 
 	$ git push origin master
 > 建议选择第二个方式提交
