@@ -112,7 +112,7 @@ ssh clone url:
 后期我会整理一些git命令发上来，敬请期待！
 
 初稿：[Vito][2] 
-修改：[Vic___][4]  [hongchuntang][5]
+修改：[Vic___][4] , [hongchuntang][5]
 
 [1]:https://github.com/LCTT/TranslateProject/wiki/07-%E5%9B%BE%E5%BD%A2%E5%8C%96%E6%93%8D%E4%BD%9C%E6%8C%87%E5%8D%97
 [2]:http://vitoinworld.farbox.com/
