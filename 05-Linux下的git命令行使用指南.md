@@ -86,8 +86,13 @@ ssh clone url:
 	或
 	$ git add filename #注意：一定要进入TranslateProject目录后再做此操作
 	$ git commit -m "translating" 
-	$ git push origin master
-> 建议选择第二个方式提交
+	$ git push origin master  
+> 建议选择第二个方式提交  
+注：在使用add添加文件到索引中时，如果文件名有空格，那么，有三种方式供你选择：  
+- 1.使用TAB键补全
+- 2.给文件名加上引号，如："a b c.md"
+- 3.使用转义符号"\"来转义如空格之类的字符，如：a\ b\ c.md
+
 
 **翻译完成**
 
