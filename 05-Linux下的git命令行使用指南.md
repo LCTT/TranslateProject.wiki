@@ -53,6 +53,11 @@ ssh clone url:
 
 > LCTT是别名，别名可以任意
 
+> 之后可以用将这个分支fetch到本地，然后可以通过branch命令查看改动，有更新的话再合并。
+
+	$ git fetch LCTT
+	$ git branch -av
+
 **获取LCTT的更新与合并**
 
 	$ git pull LCTT master
