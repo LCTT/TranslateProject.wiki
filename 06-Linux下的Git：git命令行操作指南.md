@@ -139,7 +139,7 @@ http clone url：
 
 > 在截图中标记1的是不能错的，如果顺序不对，会导致LCTT收不到你PR，但是如果你之前的操作都是正确的，这里也会是正确的，若要修改，在这一行后面有个 **“Edit”** 按钮，点击进去即可。  
 
-> 点击截图中的标记2，会要求你写提交原因或理由，一般在标题中写 **“翻译完成”** 或能描述这篇文章是你翻译完成的即可,最后点击 **“Send pull request”** 。
+> 点击截图中的标记2，会要求你写提交原因或理由，一般在标题中写**“某某翻译中”** 或 **“翻译完成”** 等可描述你所做更改的文字 ,最后点击 **“Send pull request”** 。
 
 > ![](http://e.hiphotos.bdimg.com/album/s%3D1100%3Bq%3D90/sign=279e8af5b0119313c343fbb1550837a6/7a899e510fb30f24367aa834ca95d143ad4b0320.jpg)
 
@@ -165,16 +165,9 @@ http clone url：
 
 > 3) 发起Pull Request（简称PR）
 
-感谢阅读！
+> PR的发起步骤，和之前的介绍是相同的。
 
-之后我会整理一些git命令发上来，敬请期待！（这是Vito说的哦）
-
-初稿：[Vito][2] 
-修改：[Vic___][4] , [hongchuntang][5]
-
-
-####重新Fork
-
+##5. 一些问题的解决:
 当然如果出现一些暂时无法解决的问题（比如：push的时候要求先pull，然后又无法pull；等等），这个时候有两个简单的解决方案：  
 <pre>
 1.重新clone  
@@ -198,7 +191,12 @@ http clone url：
 
 到这里你之前fork的仓库就会被删除，现在再去[LCTT][6] 重新fork一下就好。
 
+关于Git命令行工具使用的说明就到这里，感谢阅读！
 
+之后我会整理一些git命令发上来，敬请期待！（这是Vito说的哦）
+
+初稿：[Vito][2] 
+修改：[Vic___][4] , [hongchuntang][5]
 
 [1]:https://github.com/LCTT/TranslateProject/wiki/05-Windows%E4%B8%8B%E7%9A%84Git%EF%BC%9AMsysgit%E6%93%8D%E4%BD%9C%E6%8C%87%E5%8D%97
 [2]:http://vitoinworld.farbox.com/
