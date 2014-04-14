@@ -3,17 +3,45 @@
 为了防止直接修改LCTT出现误操作导致的种种问题，现在改为pull request推送（简称PR）
 </pre>
 **目录：（由于指南的篇幅过长，所以添加此目录，方便你理清思路）**
-
 <ol>
-  <ol>
-    <li>GIT的安装与配置
-      <ol>
-        <li>安装Git</li>
-        <li>配置用户名和邮箱</li>
-      </ol>
-    </li>
-  </ol>
-
+  <li>GIT的安装与配置
+    <ol>
+      <li>安装Git</li>
+      <li>配置用户名和邮箱</li>
+    </ol>
+  </li>
+  <li>Fork TranslateProject项目
+    <ol>
+      <li>进行Fork</li>
+      <li>Clone你自己的仓库到本地</li>
+    </ol>
+  </li>
+  <li>获取LCTT的更新
+    <ol>
+      <li>为LCTT添加别名</li>
+      <li>获取LCTT的更新与合并</li>
+    </ol>
+  </li>
+  <li>在自己的仓库中进行翻译工作
+    <ol>
+      <li>对你想要翻译的文章进行标注，避免重复翻译
+        <ol>
+          <li>进入TranslateProject目录</li>
+          <li>在你想翻译的文章开头进行署名</li>
+          <li>提交更改并推送到自己的仓</li>
+          <li>发起Pull Request</li>
+        </ol>
+      </li>
+      <li>对你的文章进行翻译吧</li>
+      <li>翻译完成
+        <ol>
+          <li>将文章从source目录移动到translated目录</li>
+          <li>提交更改并推送到自己的仓库</li>
+          <li>发起Pull Request</li>          
+        </ol>
+      </li>      
+    </ol>
+  </li>
 </ol>
 
 ##1. GIT的安装与配置
