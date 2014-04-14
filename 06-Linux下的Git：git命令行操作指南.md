@@ -26,14 +26,15 @@
 > 最好与github注册邮箱保持一致
 
 #2.创建自己的项目仓库
-a.在 [LCTT/TranslateProject的项目主页][6] fork主项目**
+##a.在 LCTT/TranslateProject的项目主页 fork主项目**
+
 [LCTT/TranslateProject的项目主页][6]
  
 >作为一个项目贡献者，你是不可以直接修改LCTT/TranslateProject这个仓库中的内容的。所以你要fork这个项目，从而拥有一个自己的独立的仓库。
 
 >之后，你可以对自己的仓库进行修改、提交更新。然后在自己仓库的Github页面上提交PR，从而完成对项目的贡献。
 
-**4.clone仓库到本地**
+##b.clone你自己的仓库到本地
 
 http clone url：
 
