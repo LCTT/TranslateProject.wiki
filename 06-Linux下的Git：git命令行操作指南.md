@@ -2,10 +2,16 @@
 <pre>
 为了防止直接修改LCTT出现误操作导致的种种问题，现在改为pull request推送（简称PR）
 </pre>
-**目录：**
+**目录：（由于指南的篇幅过长，所以添加此目录，方便你理清思路）**
+
 <ol>
-   <li>GIT的安装与配置</li>
+  <ol>
+    <li>GIT的安装与配置</li>
+    <li>安装Git</li>
+    <li>配置用户名和邮箱</li>
+  </ol>
 </ol>
+
 ##1. GIT的安装与配置
 ###a. 安装Git
 基于RHEL/Centos/Fedora的使用以下命令：
