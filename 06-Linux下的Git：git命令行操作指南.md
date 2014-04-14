@@ -1,8 +1,8 @@
 本篇主要介绍在命令行(linux 或者 Git Bash)下如何使用 **git** 。
 所以， **fork** 和 **pull request** 还不会以及使用**windows**的同学请参考[Msysgit操作指南][1]。
 
-#1.GIT的安装与配置
-##a.安装Git
+#1. GIT的安装与配置
+##a. 安装Git
 基于RHEL/Centos/Fedora的使用以下命令：
 
 	$su root
@@ -16,7 +16,7 @@
 
 	$ sudo pacman -S git
 
-##b.配置用户名和邮箱
+##b. 配置用户名和邮箱
 
 	$ git config --global user.name "yourname"
 	$ git config --global user.email "youremail"
@@ -25,8 +25,8 @@
 
 > 最好与github注册邮箱保持一致
 
-#2.创建自己的项目仓库
-##a.在 LCTT/TranslateProject的项目主页 fork主项目
+#2. 创建自己的项目仓库
+##a. 在 LCTT/TranslateProject的项目主页 fork主项目
 
 [LCTT/TranslateProject的项目主页][6]
  
@@ -34,7 +34,7 @@
 
 >之后，你可以对自己的仓库进行修改、提交更新。然后在自己仓库的Github页面上提交PR，从而完成对项目的贡献。
 
-##b.clone你自己的仓库到本地
+## b.clone你自己的仓库到本地
 
 http clone url：
 
