@@ -25,7 +25,7 @@
 
 > 最好与github注册邮箱保持一致
 
-**3.在[LCTT/TranslateProject的项目主页][6]fork主项目**
+**3.在 [LCTT/TranslateProject的项目主页][6] fork主项目**
 
 >作为一个项目贡献者，你是不可以直接修改LCTT/TranslateProject这个仓库中的内容的。所以你要fork这个项目，从而拥有一个自己的独立的仓库。
 
