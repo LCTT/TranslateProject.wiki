@@ -51,7 +51,7 @@ ssh clone url:
 
 
 
-**为LCTT添加别名**
+**5.为LCTT添加别名**
 
 > 这一步需要进入TranslateProject目录
 
@@ -60,8 +60,7 @@ ssh clone url:
 	$ cd TranslateProject/
 	$ git remote add LCTT https://github.com/LCTT/TranslateProject.git  
 
-> LCTT是别名，别名可以任意
-
+> 上述命令的LCTT部分是别名，别名可以任意填写
 > 之后可以用将这个分支fetch到本地，然后可以通过branch命令查看改动，有更新的话再合并。
 
 	$ git fetch LCTT
