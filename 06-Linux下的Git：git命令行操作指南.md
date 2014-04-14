@@ -2,7 +2,7 @@
 <pre>
 为了防止直接修改LCTT出现误操作导致的种种问题，现在改为pull request推送（简称PR）
 </pre>
-目录：
+**目录：**
 <ol>
    <li>GIT的安装与配置</li>
 </ol>
