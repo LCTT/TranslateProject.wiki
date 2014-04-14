@@ -79,14 +79,27 @@ ssh clone url:
 
 ##4. 在自己的仓库中进行翻译工作**
 
-###a. 对你想要翻译的文章进行标注
->进入TranslateProject目录
+###a. 对你想要翻译的文章进行标注，避免重复翻译
+> 1) 进入TranslateProject目录
 
 	$ cd TranslateProject/ #不管是对版本库做什么操作一定要先进入版本库的目录
 
+> 2) 在你想翻译的文章开头进行署名，说明此文章正在由你翻译，一般的格式是“【某某翻译中】”（或者使用英文"Your Github ID Translating")
 
+> 3) 提交更改(commit)
 
+	$ git commit -am "YourGithubID translating"  #""内可以是任何可以说明你正在翻译此篇文章的内容，如"某某翻译中"
+	$ git push origin master
+	或
+	$ git add filename #注意：一定要进入TranslateProject目录后再做此操作
+	$ git commit -m "YourGithubID translating"  #""内可以是任何可以说明你正在翻译此篇文章的内容，如"某某翻译中"
+	$ git push origin master  
 
+> 建议选择第二个方式提交（为什么呢？因为这样可以明确的指定文件，不会造成提交其他无关文件的困扰）
+注：在使用add添加文件到索引中时，如果文件名有空格，那么，有三种方式供你选择：  
+- 1.使用TAB键补全
+- 2.给文件名加上引号，如："a b c.md"
+- 3.使用转义符号"\"来转义如空格之类的字符，如：a\ b\ c.md
 
 
 
@@ -95,30 +108,6 @@ ssh clone url:
 	$ git push origin master
 
 > 输完这条命令后会提示你输入用户名和密码，只要输入相应的用户名和密码即可
-
-
-
-**对你想要翻译的文章进行标注**
-a.进入TranslateProject目录
-
-	$ cd TranslateProject/ #不管是对版本库做什么操作一定要先进入版本库的目录
-
-> b.在你想翻译的文章开头进行署名，说明此文章正在由你翻译，一般的格式是“【某某翻译中】”（或者使用英文"Your Github ID Translating")
-
-> c.提交(commit)
-
-	$ git commit -am "YourGithubID translating"  #""内可以是任何可以说明你正在翻译此篇文章的内容，如"某某翻译中"
-	$ git push origin master
-	或
-	$ git add filename #注意：一定要进入TranslateProject目录后再做此操作
-	$ git commit -m "YourGithubID translating"  #""内可以是任何可以说明你正在翻译此篇文章的内容，如"某某翻译中"
-	$ git push origin master  
-> 建议选择第二个方式提交（为什么呢？因为这样可以明确的指定文件，不会造成提交其他无关文件的困扰）
-注：在使用add添加文件到索引中时，如果文件名有空格，那么，有三种方式供你选择：  
-- 1.使用TAB键补全
-- 2.给文件名加上引号，如："a b c.md"
-- 3.使用转义符号"\"来转义如空格之类的字符，如：a\ b\ c.md
-
 
 **翻译完成**
 
