@@ -237,7 +237,8 @@ http clone url：
 之后我会整理一些git命令发上来，敬请期待！（这是Vito说的哦）
 
 初稿：[Vito][2] 
-修改：[Vic___][4] , [hongchuntang][5]
+
+修改：[Vic___][4] , [hongchuntang][5], [intermerlin][7]
 
 [1]:https://github.com/LCTT/TranslateProject/wiki/05-Windows%E4%B8%8B%E7%9A%84Git%EF%BC%9AMsysgit%E6%93%8D%E4%BD%9C%E6%8C%87%E5%8D%97
 [2]:http://vitoinworld.farbox.com/
@@ -245,3 +246,4 @@ http clone url：
 [4]:http://www.vicyu.net/
 [5]:https://github.com/hongchuntang
 [6]:https://github.com/LCTT/TranslateProject
+[7]:https://github.com/intermerlin
