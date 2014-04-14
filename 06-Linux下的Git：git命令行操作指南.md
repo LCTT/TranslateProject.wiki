@@ -39,7 +39,13 @@
           <li>2)提交更改并推送到自己的仓库</li>
           <li>3)发起Pull Request</li>          
         </ul>
-      </li>      
+      </li>
+    </ul>
+  </li>
+  <li>一些问题的解决
+    <ul>
+      <li>重新clone</li>
+      <li>重新fork</li>
     </ul>
   </li>
 </ol>
