@@ -2,7 +2,7 @@
 
 **安装git**
 
-基于RHEL/Centos/Fedore的使用以下命令：
+基于RHEL/Centos/Fedora的使用以下命令：
 
 	$su root
 	# yum -y install git
