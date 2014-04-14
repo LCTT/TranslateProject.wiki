@@ -25,6 +25,7 @@
 
 > 最好与github注册邮箱保持一致
 
+**在[LCTT/TranslateProject的项目主页][6]**fork**主项目**
 **clone仓库到本地**
 
 >  clone到本地前请先确认 已经**fork**主项目 
@@ -134,3 +135,4 @@ ssh clone url:
 [3]:https://help.github.com/articles/generating-ssh-keys
 [4]:http://www.vicyu.net/
 [5]:https://github.com/hongchuntang
+[6]:https://github.com/LCTT/TranslateProject
