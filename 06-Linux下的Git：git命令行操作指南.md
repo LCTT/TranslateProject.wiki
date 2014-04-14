@@ -116,6 +116,34 @@ http clone url：
 - 3.使用转义符号"\"来转义如空格之类的字符，如：a\ b\ c.md
 
 > 4) 发起Pull Request（简称PR）
+> PR在GUI工具里是无法进行的，我们要回到网页上继续操作。
+
+> 打开GitHub网页，点击自己的用户名。
+
+> ![](http://c.hiphotos.bdimg.com/album/s%3D1100%3Bq%3D90/sign=7e9101011f950a7b71354ac53ae159a8/48540923dd54564ea0c1be0eb1de9c82d1584f64.jpg)
+
+> 选择我们已Fork的LCTT的项目。
+
+> ![](http://d.hiphotos.bdimg.com/album/s%3D1100%3Bq%3D90/sign=b2865615b11bb0518b24b729064ae1c5/e61190ef76c6a7efd5eaf211fffaaf51f3de663c.jpg)
+
+> 然后点击这个 **“Compare&review”** 按钮，注意是绿色这个。
+
+> ![](http://f.hiphotos.bdimg.com/album/s%3D1100%3Bq%3D90/sign=0d9c06c1a5efce1bee2bcccb9f61c8af/8718367adab44aedb300fbd3b11c8701a18bfbbf.jpg)
+
+下面的截图中，有个重点不能错。
+
+> ![](http://h.hiphotos.bdimg.com/album/s%3D1100%3Bq%3D90/sign=a633cc39b33533faf1b6972f98e3c66e/908fa0ec08fa513d997c29e93f6d55fbb2fbd937.jpg)
+
+> 在截图中标记1的是不能错的，如果顺序不对，会导致LCTT收不到你PR，但是如果你之前的操作都是正确的，这里也会是正确的，若要修改，在这一行后面有个 **“Edit”** 按钮，点击进去即可。  
+
+> 点击截图中的标记2，会要求你写提交原因或理由，一般在标题中写 **“翻译完成”** 或能描述这篇文章是你翻译完成的即可,最后点击 **“Send pull request”** 。
+
+> ![](http://e.hiphotos.bdimg.com/album/s%3D1100%3Bq%3D90/sign=279e8af5b0119313c343fbb1550837a6/7a899e510fb30f24367aa834ca95d143ad4b0320.jpg)
+
+> 如果想要查看是否成功PR，进入LCTT项目，点击侧边栏的 **“Pull Request”** ，点击进去后就能看到。
+
+> ![](http://g.hiphotos.bdimg.com/album/s%3D1100%3Bq%3D90/sign=c974e388a2ec08fa220017a669de061c/32fa828ba61ea8d3c3683333950a304e251f58ba.jpg)  
+> ![](http://h.hiphotos.bdimg.com/album/s%3D1100%3Bq%3D90/sign=64b0db703b12b31bc36cc928b6280d0b/e4dde71190ef76c6b0d2bc1c9f16fdfaaf516780.jpg)
 
 ###b. 对你的文章进行翻译吧。（喂，还不快去翻译？）
 ###c. 翻译完成
