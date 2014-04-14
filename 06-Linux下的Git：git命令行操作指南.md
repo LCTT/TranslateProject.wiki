@@ -28,7 +28,7 @@
         <ol>
           <li>进入TranslateProject目录</li>
           <li>在你想翻译的文章开头进行署名</li>
-          <li>提交更改并推送到自己的仓</li>
+          <li>提交更改并推送到自己的仓库</li>
           <li>发起Pull Request</li>
         </ol>
       </li>
@@ -140,7 +140,7 @@ http clone url：
 
 > 2) 在你想翻译的文章开头进行署名，说明此文章正在由你翻译，一般的格式是“【某某翻译中】”（或者使用英文"Your Github ID Translating")
 
-> 3) 提交更改(commit)
+> 3) 提交更改并推送到自己的仓库
 
 	$ git commit -am "YourGithubID translating"  #""内可以是任何可以说明你正在翻译此篇文章的内容，如"某某翻译中"
 	$ git push origin master
@@ -198,7 +198,7 @@ http clone url：
 	或
 	$ cp source/filename translated/
 	$ rm -fr source/filename
-> 2) 推送到自己的仓库
+> 2) 提交更改并推送到自己的仓库
 
     $ cd TranslateProject/
     $ git commit -am "translated"
