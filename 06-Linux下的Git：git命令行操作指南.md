@@ -96,12 +96,30 @@ ssh clone url:
 	$ git push origin master  
 
 > 建议选择第二个方式提交（为什么呢？因为这样可以明确的指定文件，不会造成提交其他无关文件的困扰）
->注：在使用add添加文件到索引中时，如果文件名有空格，那么，有三种方式供你选择：  
+
+> 注：在使用add添加文件到索引中时，如果文件名有空格，那么，有三种方式供你选择：  
 - 1.使用TAB键补全
 - 2.给文件名加上引号，如："a b c.md"
 - 3.使用转义符号"\"来转义如空格之类的字符，如：a\ b\ c.md
 
+> 4) 发起Pull Request（简称PR）
 
+###b. 对你的文章进行翻译吧。（喂，还不快去翻译？）
+###c. 翻译完成
+> 1) 翻译完成需要将文章从source目录移动到translated目录（source目录中不要保留文章的英文原始档案）
+
+	$ cd TranslateProject/
+	$ mv source/filename translated/
+	或
+	$ cp source/filename translated/
+	$ rm -fr source/filename
+> 2) 推送到自己的仓库
+
+    $ cd TranslateProject/
+    $ git commit -am "translated"
+    $ git push origin master
+
+> 3) 发起Pull Request（简称PR）
 
 **8.上传到自己的仓库**
 
@@ -109,27 +127,11 @@ ssh clone url:
 
 > 输完这条命令后会提示你输入用户名和密码，只要输入相应的用户名和密码即可
 
-**翻译完成**
 
-> 翻译完成需要将文章从source目录移动到translated目录
-
-	$ cd TranslateProject/
-	$ mv source/filename translated/
-	或
-	$ cp source/filename translated/
-	$ rm -fr source/filename
-
-> 推送到自己的仓库
-
-    $ cd TranslateProject/
-    $ git commit -am "translated"
-    $ git push origin master
-
-到此命令行的操作结束，接下来去网页上pull request吧！
 
 感谢阅读！
 
-之后我会整理一些git命令发上来，敬请期待！
+之后我会整理一些git命令发上来，敬请期待！（这是Vito说的哦）
 
 初稿：[Vito][2] 
 修改：[Vic___][4] , [hongchuntang][5]
