@@ -1,8 +1,8 @@
 本篇主要介绍在命令行(linux 或者 Git Bash)下如何使用 **git** 。
 所以， **fork** 和 **pull request** 还不会以及使用**windows**的同学请参考[Msysgit操作指南][1]。
 
-# GIT的安装与配置
-
+#1.GIT的安装与配置
+##a.安装Git
 基于RHEL/Centos/Fedora的使用以下命令：
 
 	$su root
@@ -16,7 +16,7 @@
 
 	$ sudo pacman -S git
 
-**2.配置用户名和邮箱**
+##b.配置用户名和邮箱
 
 	$ git config --global user.name "yourname"
 	$ git config --global user.email "youremail"
