@@ -66,13 +66,15 @@ ssh clone url:
 	$ git fetch LCTT
 	$ git branch -av
 
-**获取LCTT的更新与合并**
+**6.获取LCTT的更新与合并**
 
 	$ git pull LCTT master
 
 > PS：克隆完后，所使用的url，系统会自动别名为origin，所以origin就是你的克隆url
 
-**上传到自己的仓库**
+**7.对自己的仓库进行修改**
+> 这步请参阅下面的详细说明。
+**8.上传到自己的仓库**
 
 	$ git push origin master
 
@@ -80,7 +82,7 @@ ssh clone url:
 
 
 
-###修改文章后的操作
+###对自己的仓库进行修改。
 
 修改文章有两种操作，一是标注，为了避免别人重复翻译；二是翻译完成
 
