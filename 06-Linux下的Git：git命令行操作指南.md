@@ -6,10 +6,14 @@
 
 <ol>
   <ol>
-    <li>GIT的安装与配置</li>
-    <li>安装Git</li>
-    <li>配置用户名和邮箱</li>
+    <li>GIT的安装与配置
+      <ol>
+        <li>安装Git</li>
+        <li>配置用户名和邮箱</li>
+      </ol>
+    </li>
   </ol>
+
 </ol>
 
 ##1. GIT的安装与配置
