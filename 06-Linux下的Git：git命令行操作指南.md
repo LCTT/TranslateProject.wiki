@@ -77,7 +77,7 @@ ssh clone url:
 
 > PS：克隆完后，所使用的url，系统会自动别名为origin，所以origin就是你的克隆url
 
-##4. 在自己的仓库中进行翻译工作**
+##4. 在自己的仓库中进行翻译工作
 
 ###a. 对你想要翻译的文章进行标注，避免重复翻译
 > 1) 进入TranslateProject目录
@@ -120,14 +120,6 @@ ssh clone url:
     $ git push origin master
 
 > 3) 发起Pull Request（简称PR）
-
-**8.上传到自己的仓库**
-
-	$ git push origin master
-
-> 输完这条命令后会提示你输入用户名和密码，只要输入相应的用户名和密码即可
-
-
 
 感谢阅读！
 
