@@ -33,6 +33,7 @@
 > 作为一个项目贡献者，你是不可以直接修改LCTT/TranslateProject这个仓库中的内容的。所以你要fork这个项目，从而拥有一个自己的独立的仓库。
 
 > 之后，你可以对自己的仓库进行修改、提交更新。然后在自己仓库的Github页面上提交PR，从而完成对项目的贡献。
+
 > （其中的相关词汇，你会在后续介绍中，逐渐明白）
 
 ###a. 进行Fork
@@ -46,32 +47,6 @@
 ![](http://g.hiphotos.bdimg.com/album/s%3D1100%3Bq%3D90/sign=f8702231aeaf2eddd0f14de8bd203a98/79f0f736afc37931842cda1ee9c4b74543a91144.jpg)
 
 在这里我们选择有自己名字的仓库，如果一切顺利（当然这里一般不会出什么错），会跳转到自己仓库页面，这就完成了Fork。
-
-####重新Fork
-
-当然如果出现一些暂时无法解决的问题（比如：push的时候要求先pull，然后又无法pull；等等），这个时候有两个简单的解决方案：  
-<pre>
-1.重新clone  
-2.重新fork
-</pre>  
-
-重新clone，就是把 **本地的TranslateProject删除** ，然后再clone一次。但是不是每次重新clone都能解决问题。
-所以就有了重新fork，步骤如下：
-
-例如 ，你要删除已经fork过的TranslateProject，那么操作如下：  
-到自己fork过的仓库里选择 **settting** ，然后选择 **Options** ==> **delete this repository** ，如图：
-
-![](http://d.hiphotos.bdimg.com/album/s%3D1600%3Bq%3D90/sign=5186912ce9c4b7453094b310ffcc2566/3801213fb80e7bec0f3414e42d2eb9389a506bcc.jpg)
-
-![](http://a.hiphotos.bdimg.com/album/s%3D1600%3Bq%3D90/sign=dcab1598c9ef7609380b9d991eed98bd/faedab64034f78f027698bf67b310a55b3191c50.jpg)
-
-
-![](http://d.hiphotos.bdimg.com/album/s%3D1600%3Bq%3D90/sign=81691eb2eb50352ab561210e6373c083/0824ab18972bd4078e60c2f879899e510fb3090b.jpg)
-
-到这里你之前fork的仓库就会被删除，现在再去[LCTT][6] 重新fork一下就好。
-
- 
-
 
 ###b. clone你自己的仓库到本地
 
@@ -166,6 +141,34 @@ ssh clone url:
 
 初稿：[Vito][2] 
 修改：[Vic___][4] , [hongchuntang][5]
+
+
+####重新Fork
+
+当然如果出现一些暂时无法解决的问题（比如：push的时候要求先pull，然后又无法pull；等等），这个时候有两个简单的解决方案：  
+<pre>
+1.重新clone  
+2.重新fork
+</pre>  
+
+重新clone，就是把 **本地的TranslateProject删除** ，然后再clone一次。但是不是每次重新clone都能解决问题。
+
+所以就有了重新fork，步骤如下：
+
+例如 ，你要删除已经fork过的TranslateProject，那么操作如下：  
+
+到自己fork过的仓库里选择 **settting** ，然后选择 **Options** ==> **delete this repository** ，如图：
+
+![](http://d.hiphotos.bdimg.com/album/s%3D1600%3Bq%3D90/sign=5186912ce9c4b7453094b310ffcc2566/3801213fb80e7bec0f3414e42d2eb9389a506bcc.jpg)
+
+![](http://a.hiphotos.bdimg.com/album/s%3D1600%3Bq%3D90/sign=dcab1598c9ef7609380b9d991eed98bd/faedab64034f78f027698bf67b310a55b3191c50.jpg)
+
+
+![](http://d.hiphotos.bdimg.com/album/s%3D1600%3Bq%3D90/sign=81691eb2eb50352ab561210e6373c083/0824ab18972bd4078e60c2f879899e510fb3090b.jpg)
+
+到这里你之前fork的仓库就会被删除，现在再去[LCTT][6] 重新fork一下就好。
+
+
 
 [1]:https://github.com/LCTT/TranslateProject/wiki/05-Windows%E4%B8%8B%E7%9A%84Git%EF%BC%9AMsysgit%E6%93%8D%E4%BD%9C%E6%8C%87%E5%8D%97
 [2]:http://vitoinworld.farbox.com/
