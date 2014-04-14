@@ -11,6 +11,10 @@
 
 	$ sudo apt-get install git
 
+基于Arch的使用以下命令：
+
+        $ sudo pacman -S git
+
 **配置用户名和邮箱**
 
 	$ git config --global user.name "yourname"
