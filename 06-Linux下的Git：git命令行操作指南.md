@@ -72,7 +72,8 @@ ssh clone url:
 
 > PS：克隆完后，所使用的url，系统会自动别名为origin，所以origin就是你的克隆url
 
-**7.对自己的仓库进行修改**
+**7.在自己的仓库中进行翻译工作**
+
 > 这步请参阅下面的详细说明。
 
 **8.上传到自己的仓库**
@@ -83,14 +84,14 @@ ssh clone url:
 
 
 
-###对自己的仓库进行修改。
+###如何在自己的仓库中进行翻译工作
 
-修改文章有两种操作，一是标注，为了避免别人重复翻译；二是翻译完成
+在我们获取了LCTT的更新并合并到自己的仓库后，翻译工作的一般步骤是这样的：
 
-**标注**
+1. 对你想要翻译的文章进行标注
 
-在文章开头署名以示文章正在由你翻译，之后需要提交到仓库
 
+**对你想要翻译的文章进行标注**
 > 进入TranslateProject目录
 
 	$ cd TranslateProject/ #不管是对版本库做什么操作一定要先进入版本库的目录
@@ -99,7 +100,7 @@ ssh clone url:
 
 > 提交
 
-	$ git commit -am "translating"  #"translating"可以是其他表示你正在翻译的说明，如"翻译中"
+	$ git commit -am "Your Github ID translating"  #"Your Github ID translating translating"可以是其他表示你正在翻译的说明，如"翻译中"
 	$ git push origin master
 	或
 	$ git add filename #注意：一定要进入TranslateProject目录后再做此操作
