@@ -16,7 +16,7 @@
 
 	$ sudo pacman -S git
 
-**配置用户名和邮箱**
+**2.配置用户名和邮箱**
 
 	$ git config --global user.name "yourname"
 	$ git config --global user.email "youremail"
@@ -25,11 +25,9 @@
 
 > 最好与github注册邮箱保持一致
 
-**在[LCTT/TranslateProject的项目主页][6]fork主项目**
+**3.在[LCTT/TranslateProject的项目主页][6]fork主项目**
 
-**clone仓库到本地**
-
->  clone到本地前请先确认 已经**fork**主项目 
+**4.clone仓库到本地**
 
 http clone url：
 
