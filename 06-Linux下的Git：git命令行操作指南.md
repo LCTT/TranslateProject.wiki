@@ -27,10 +27,43 @@
 
 > 最好与github注册邮箱保持一致
 
-##2. Fork TranslateProject项目，从而创建自己的项目仓库
-###a. 在 LCTT/TranslateProject的项目主页 fork主项目
+##2. Fork TranslateProject项目
+###a. 进行Fork
 
-[LCTT/TranslateProject的项目主页][6]
+###Fork
+
+要PR推送，首先，我们需要去[LCTT项目][6]把仓库Fork到自己的仓库里。  
+
+![](http://f.hiphotos.bdimg.com/album/s%3D1100%3Bq%3D90/sign=c30853f43887e9504617f76d20086832/d1160924ab18972ba10f5cfde4cd7b899e510acb.jpg)
+
+如上图所示，我们点击 **"Fork"** 按钮，接下来会让你选择Fork到哪。
+
+![](http://g.hiphotos.bdimg.com/album/s%3D1100%3Bq%3D90/sign=f8702231aeaf2eddd0f14de8bd203a98/79f0f736afc37931842cda1ee9c4b74543a91144.jpg)
+
+在这里我们选择有自己名字的仓库，如果一切顺利（当然这里一般不会出什么错），会跳转到自己仓库页面，这就完成了Fork。
+
+####重新Fork
+
+当然如果出现一些暂时无法解决的问题（such as，push的时候要求先pull，然后又无法pull等等），这个时候有两个简单的解决方案：  
+<pre>
+1.重新clone  
+2.重新fork
+</pre>  
+
+重新clone就不用多说了吧，无非就是把 **本地的TranslateProject删除** 然后再clone一份就好。但是不是每次重新clone都能解决问题，so，祭出大招，重新fork，步骤如下：
+
+for example ，你要删除已经fork过的TranslateProject，那么操作如下：  
+到自己fork过的仓库里选择 **settting** ，然后选择 **Options** ==> **delete this repository** ，如图：
+
+![](http://d.hiphotos.bdimg.com/album/s%3D1600%3Bq%3D90/sign=5186912ce9c4b7453094b310ffcc2566/3801213fb80e7bec0f3414e42d2eb9389a506bcc.jpg)
+
+![](http://a.hiphotos.bdimg.com/album/s%3D1600%3Bq%3D90/sign=dcab1598c9ef7609380b9d991eed98bd/faedab64034f78f027698bf67b310a55b3191c50.jpg)
+
+
+![](http://d.hiphotos.bdimg.com/album/s%3D1600%3Bq%3D90/sign=81691eb2eb50352ab561210e6373c083/0824ab18972bd4078e60c2f879899e510fb3090b.jpg)
+
+到这里你之前fork的仓库就会被删除，现在再去[LCTT][6] 重新fork一下就好。
+
  
 >作为一个项目贡献者，你是不可以直接修改LCTT/TranslateProject这个仓库中的内容的。所以你要fork这个项目，从而拥有一个自己的独立的仓库。
 
