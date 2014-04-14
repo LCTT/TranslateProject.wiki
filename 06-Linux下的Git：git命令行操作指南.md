@@ -5,42 +5,42 @@
 **目录：（由于指南的篇幅过长，所以添加此目录，方便你理清思路）**
 <ol>
   <li>GIT的安装与配置
-    <ol type="a">
-      <li>安装Git</li>
-      <li>配置用户名和邮箱</li>
-    </ol>
+    <ul>
+      <li>a.安装Git</li>
+      <li>b.配置用户名和邮箱</li>
+    </ul>
   </li>
   <li>Fork TranslateProject项目
-    <ol type="a">
-      <li>进行Fork</li>
-      <li>Clone你自己的仓库到本地</li>
-    </ol>
+    <ul>
+      <li>a.进行Fork</li>
+      <li>b.Clone你自己的仓库到本地</li>
+    </ul>
   </li>
   <li>获取LCTT的更新
-    <ol type="a">
-      <li>为LCTT添加别名</li>
-      <li>获取LCTT的更新与合并</li>
-    </ol>
+    <ul>
+      <li>a.为LCTT添加别名</li>
+      <li>b.获取LCTT的更新与合并</li>
+    </ul>
   </li>
   <li>在自己的仓库中进行翻译工作
-    <ol type="a">
-      <li>对你想要翻译的文章进行标注，避免重复翻译
-        <ol>
-          <li>进入TranslateProject目录</li>
-          <li>在你想翻译的文章开头进行署名</li>
-          <li>提交更改并推送到自己的仓库</li>
-          <li>发起Pull Request</li>
-        </ol>
+    <ul>
+      <li>a.对你想要翻译的文章进行标注，避免重复翻译
+        <ul>
+          <li>1)进入TranslateProject目录</li>
+          <li>2)在你想翻译的文章开头进行署名</li>
+          <li>3)提交更改并推送到自己的仓库</li>
+          <li>4)发起Pull Request</li>
+        </ul>
       </li>
-      <li>对你的文章进行翻译吧</li>
-      <li>翻译完成
-        <ol>
-          <li>将文章从source目录移动到translated目录</li>
-          <li>提交更改并推送到自己的仓库</li>
-          <li>发起Pull Request</li>          
-        </ol>
+      <li>b.对你的文章进行翻译吧</li>
+      <li>c.翻译完成
+        <ul>
+          <li>1)将文章从source目录移动到translated目录</li>
+          <li>2)提交更改并推送到自己的仓库</li>
+          <li>3)发起Pull Request</li>          
+        </ul>
       </li>      
-    </ol>
+    </ul>
   </li>
 </ol>
 
