@@ -100,13 +100,13 @@ ssh clone url:
 
 > 提交
 
-	$ git commit -am "Your Github ID translating"  #"Your Github ID translating translating"可以是其他表示你正在翻译的说明，如"翻译中"
+	$ git commit -am "YourGithubID translating"  #""内可以是任何可以说明你正在翻译此篇文章的内容，如"某某翻译中"
 	$ git push origin master
 	或
 	$ git add filename #注意：一定要进入TranslateProject目录后再做此操作
-	$ git commit -m "translating" 
+	$ git commit -m "YourGithubID translating"  #""内可以是任何可以说明你正在翻译此篇文章的内容，如"某某翻译中"
 	$ git push origin master  
-> 建议选择第二个方式提交  
+> 建议选择第二个方式提交（为什么呢？因为这样可以明确的指定文件）
 注：在使用add添加文件到索引中时，如果文件名有空格，那么，有三种方式供你选择：  
 - 1.使用TAB键补全
 - 2.给文件名加上引号，如："a b c.md"
