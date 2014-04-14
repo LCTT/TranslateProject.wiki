@@ -1,5 +1,7 @@
 本篇主要介绍在命令行(linux 或者 Git Bash)下如何使用 **git** 。
-所以， **fork** 和 **pull request** 还不会以及使用**windows**的同学请参考[Msysgit操作指南][1]。
+<pre>
+为了防止直接修改LCTT出现误操作导致的种种问题，现在改为pull request推送（以下及日常Q群中简称PR）
+</pre>
 
 ##1. GIT的安装与配置
 ###a. 安装Git
