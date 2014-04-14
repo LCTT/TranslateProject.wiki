@@ -13,7 +13,7 @@
 
 基于Arch的使用以下命令：
 
-        $ sudo pacman -S git
+	$ sudo pacman -S git
 
 **配置用户名和邮箱**
 
