@@ -119,7 +119,7 @@ http clone url：
 
 > 默认情况下，PR操作是无法使用CLI工具进行的，我们要回到网页上继续操作。
 
-> （但是，如果你非要使用CLI工具进行PR操作，请访问[github command line tools](http://nodegh.io/)
+> （但是，如果你非要使用CLI工具进行PR操作，请访问 [Github command line tools](http://nodegh.io/)（网站的访问和工具的下载都需要翻墙）
 
 > 打开GitHub网页，点击自己的用户名。
 
