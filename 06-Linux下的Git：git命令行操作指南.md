@@ -25,7 +25,8 @@
 
 > 最好与github注册邮箱保持一致
 
-**在[LCTT/TranslateProject的项目主页][6]**fork**主项目**
+**在[LCTT/TranslateProject的项目主页][6]fork主项目**
+
 **clone仓库到本地**
 
 >  clone到本地前请先确认 已经**fork**主项目 
