@@ -28,9 +28,11 @@
 > 最好与github注册邮箱保持一致
 
 ##2. Fork TranslateProject项目
+> 为什么要fork？
+>作为一个项目贡献者，你是不可以直接修改LCTT/TranslateProject这个仓库中的内容的。所以你要fork这个项目，从而拥有一个自己的独立的仓库。
+>之后，你可以对自己的仓库进行修改、提交更新。然后在自己仓库的Github页面上提交PR，从而完成对项目的贡献。
+>（其中的相关词汇，你会在后续介绍中，逐渐明白）
 ###a. 进行Fork
-
-###Fork
 
 要PR推送，首先，我们需要去[LCTT项目][6]把仓库Fork到自己的仓库里。  
 
@@ -50,9 +52,10 @@
 2.重新fork
 </pre>  
 
-重新clone就不用多说了吧，无非就是把 **本地的TranslateProject删除** 然后再clone一份就好。但是不是每次重新clone都能解决问题，so，祭出大招，重新fork，步骤如下：
+重新clone，就是把 **本地的TranslateProject删除** ，然后再clone一次。但是不是每次重新clone都能解决问题。
+所以就有了重新fork，步骤如下：
 
-for example ，你要删除已经fork过的TranslateProject，那么操作如下：  
+例如 ，你要删除已经fork过的TranslateProject，那么操作如下：  
 到自己fork过的仓库里选择 **settting** ，然后选择 **Options** ==> **delete this repository** ，如图：
 
 ![](http://d.hiphotos.bdimg.com/album/s%3D1600%3Bq%3D90/sign=5186912ce9c4b7453094b310ffcc2566/3801213fb80e7bec0f3414e42d2eb9389a506bcc.jpg)
@@ -65,9 +68,7 @@ for example ，你要删除已经fork过的TranslateProject，那么操作如下
 到这里你之前fork的仓库就会被删除，现在再去[LCTT][6] 重新fork一下就好。
 
  
->作为一个项目贡献者，你是不可以直接修改LCTT/TranslateProject这个仓库中的内容的。所以你要fork这个项目，从而拥有一个自己的独立的仓库。
 
->之后，你可以对自己的仓库进行修改、提交更新。然后在自己仓库的Github页面上提交PR，从而完成对项目的贡献。
 
 ###b. clone你自己的仓库到本地
 
