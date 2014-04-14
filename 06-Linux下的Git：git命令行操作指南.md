@@ -1,4 +1,5 @@
-本篇主要介绍在命令行(linux 或者 Git Bash)下如何使用 **git** ，所以， **fork** 和 **pull request** 还不会以及使用**windows**的同学请参考[07 图形化操作指南][1]。
+本篇主要介绍在命令行(linux 或者 Git Bash)下如何使用 **git** 。
+所以， **fork** 和 **pull request** 还不会以及使用**windows**的同学请参考[Msysgit操作指南][1]。
 
 **安装git**
 
@@ -128,7 +129,7 @@ ssh clone url:
 初稿：[Vito][2] 
 修改：[Vic___][4] , [hongchuntang][5]
 
-[1]:https://github.com/LCTT/TranslateProject/wiki/07-%E5%9B%BE%E5%BD%A2%E5%8C%96%E6%93%8D%E4%BD%9C%E6%8C%87%E5%8D%97
+[1]:https://github.com/LCTT/TranslateProject/wiki/05-Windows%E4%B8%8B%E7%9A%84Git%EF%BC%9AMsysgit%E6%93%8D%E4%BD%9C%E6%8C%87%E5%8D%97
 [2]:http://vitoinworld.farbox.com/
 [3]:https://help.github.com/articles/generating-ssh-keys
 [4]:http://www.vicyu.net/
