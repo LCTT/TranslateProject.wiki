@@ -49,19 +49,17 @@
 在这里我们选择有自己名字的仓库，如果一切顺利（当然这里一般不会出什么错），会跳转到自己仓库页面，这就完成了Fork。
 
 ###b. Clone你自己的仓库到本地
-
-http clone url：
-
-	$ git clone https://github.com/yourname/TranslateProject.git
-
 ssh clone url:
 
 	$ git clone git@github.com:yourname/TranslateProject.git
 
-
 > ssh 比 http模式更加安全和快速，但ssh需要配置SSH-key
 
 > [生成和配置SSH-key][3]
+
+http clone url：
+
+	$ git clone https://github.com/yourname/TranslateProject.git
 
 > 你所需要的url 来自 "fork完成后，你自己的TranslateProject项目页面",具体位置就是下面有标记的地方
 > ![](http://a.hiphotos.bdimg.com/album/s%3D1100%3Bq%3D90/sign=3b5a6cc260d9f2d3241120ee99dcb162/d009b3de9c82d1588c110a92820a19d8bc3e4205.jpg)
