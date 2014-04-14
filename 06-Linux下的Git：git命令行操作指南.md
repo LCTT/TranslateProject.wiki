@@ -26,7 +26,7 @@
 > 最好与github注册邮箱保持一致
 
 #2.创建自己的项目仓库
-##a.在 LCTT/TranslateProject的项目主页 fork主项目**
+##a.在 LCTT/TranslateProject的项目主页 fork主项目
 
 [LCTT/TranslateProject的项目主页][6]
  
