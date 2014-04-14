@@ -116,7 +116,10 @@ http clone url：
 - 3.使用转义符号"\"来转义如空格之类的字符，如：a\ b\ c.md
 
 > 4) 发起Pull Request（简称PR）
-> PR在GUI工具里是无法进行的，我们要回到网页上继续操作。
+
+> 默认情况下，PR操作是无法使用CLI工具进行的，我们要回到网页上继续操作。
+
+> （但是，如果你非要使用CLI工具进行PR操作，请访问[github command line tools](http://nodegh.io/)
 
 > 打开GitHub网页，点击自己的用户名。
 
