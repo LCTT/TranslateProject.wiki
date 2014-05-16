@@ -67,7 +67,7 @@ ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQC4f6srXVUddtjZdZ9sXzsQWvuJDNvKCplnSYS6lJjk
 ```
 
 将输出的公钥复制下来，接下来登陆GitHub界面，按下图步骤操作：
-![图2-1：公钥添加操作](https://raw.githubusercontent.com/wiki/LCTT/TranslateProject/resources/lctt-handbook-2-1.png)
+[![图2-1：公钥添加操作](https://raw.githubusercontent.com/wiki/LCTT/TranslateProject/resources/lctt-handbook-2-1.png)](https://raw.githubusercontent.com/wiki/LCTT/TranslateProject/resources/lctt-handbook-2-1.png)
 
 完成后，公钥将被导入，如图：
-![图2-2：公钥添加完成](https://raw.githubusercontent.com/wiki/LCTT/TranslateProject/resources/lctt-handbook-2-1.png)
+[![图2-2：公钥添加完成](https://raw.githubusercontent.com/wiki/LCTT/TranslateProject/resources/lctt-handbook-2-2.png)](https://raw.githubusercontent.com/wiki/LCTT/TranslateProject/resources/lctt-handbook-2-2.png)
