@@ -206,7 +206,8 @@ http clone url：
 	$ rm -fr source/filename
 > 2) 提交更改并推送到自己的仓库
 
-    $ cd TranslateProject/
+    $ cd TranslateProject/  
+    $ git add -A
     $ git commit -am "translated"
     $ git push origin master
 
