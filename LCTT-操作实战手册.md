@@ -42,7 +42,7 @@ Created directory '/home/viz/.ssh'.
 Your identification has been saved in /home/viz/.ssh/id_rsa.
 Your public key has been saved in /home/viz/.ssh/id_rsa.pub.
 The key fingerprint is:
-f0:ec:e7:99:60:45:c7:ed:8a:94:a8:f8:36:68:42:79 viz@ThinkViz
+9a:d4:c2:ac:2d:85:a3:22:2c:e4:a3:cd:33:26:25:85 viz@ThinkViz
 The key's randomart image is:
 +--[ RSA 2048]----+
 |                 |
@@ -57,7 +57,7 @@ The key's randomart image is:
 +-----------------+
 ```
 
-密钥生成后执行：
+密钥生成后导出公钥执行：
 ```bash
 $ cat ~/.ssh/id_rsa.pub
 ```
@@ -66,4 +66,8 @@ $ cat ~/.ssh/id_rsa.pub
 ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQC4f6srXVUddtjZdZ9sXzsQWvuJDNvKCplnSYS6lJjkJrttYbspGB5VTBOZd4nQEOlhlpn6SjJVxZcwCZcBHIk6pHoXQMobE9FXPpPR37KouoT9upEI7/ce/KV4VQQr0t/iipkNVDeKJUaZjvKknHWl+YqL7QLZVwYjsD2ScmIdhkQdO6X2/OmQT6VMHdbBtDSJjNg9TBFUWfFr1vNx2K+CLKfUsq3xd496UreSFmBsALR5I9sC7XiphxJO0AhCSm4vImfxTKWAsloKaS6Nf/fmDilGe5B98b9tYMu2wgitCmWKbLrsk7WdMf8ge+NNoyHMaj1JGnTr+lZqwIILa8KZ viz@Think-Viz
 ```
 
-将输出复制下来，输出样例：
+将输出的公钥复制下来，接下来登陆GitHub界面，按下图步骤操作：
+![图2-1：公钥添加操作](https://raw.githubusercontent.com/wiki/LCTT/TranslateProject/resources/lctt-handbook-2-1.png)
+
+完成后，公钥将被导入，如图：
+![图2-2：公钥添加完成](https://raw.githubusercontent.com/wiki/LCTT/TranslateProject/resources/lctt-handbook-2-1.png)
