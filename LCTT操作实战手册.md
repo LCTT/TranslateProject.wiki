@@ -1,1 +1,1 @@
-![LCTT Logo](https://raw.githubusercontent.com/wiki/LCTT/TranslateProject/resources/lctt_logo.gif =250x)
+<img src="https://raw.githubusercontent.com/wiki/LCTT/TranslateProject/resources/lctt_logo.gif" alt="LCTT Logo" height="128" width="128"><span style="font-size: 36pt;">Linux.Cn Translate Team (LCTT)</span>
