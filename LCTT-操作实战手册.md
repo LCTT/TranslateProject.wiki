@@ -19,7 +19,6 @@ $ sudo update; sudo apt-get install git -y
 ```
 输入密码后 git 将被安装至系统。
 
-
 配置 git 执行：
 ```bash
 $ git config --global user.name "NAME"
@@ -71,3 +70,5 @@ ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQC4f6srXVUddtjZdZ9sXzsQWvuJDNvKCplnSYS6lJjk
 
 完成后，公钥将被导入，如图：
 [![图2-2：公钥添加完成](https://raw.githubusercontent.com/wiki/LCTT/TranslateProject/resources/lctt-handbook-2-2.png)](https://raw.githubusercontent.com/wiki/LCTT/TranslateProject/resources/lctt-handbook-2-2.png)
+
+#### （未完，待续……）
