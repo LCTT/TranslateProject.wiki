@@ -17,7 +17,8 @@
 ```bash
 $ sudo update; sudo apt-get install git -y
 ```
-输入密码后 git 将被安装至系统
+输入密码后 git 将被安装至系统。
+
 
 配置 git 执行：
 ```bash
@@ -55,3 +56,14 @@ The key's randomart image is:
 |   o ...  +      |
 +-----------------+
 ```
+
+密钥生成后执行：
+```bash
+$ cat ~/.ssh/id_rsa.pub
+```
+输出样例：
+```
+ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABAQC4f6srXVUddtjZdZ9sXzsQWvuJDNvKCplnSYS6lJjkJrttYbspGB5VTBOZd4nQEOlhlpn6SjJVxZcwCZcBHIk6pHoXQMobE9FXPpPR37KouoT9upEI7/ce/KV4VQQr0t/iipkNVDeKJUaZjvKknHWl+YqL7QLZVwYjsD2ScmIdhkQdO6X2/OmQT6VMHdbBtDSJjNg9TBFUWfFr1vNx2K+CLKfUsq3xd496UreSFmBsALR5I9sC7XiphxJO0AhCSm4vImfxTKWAsloKaS6Nf/fmDilGe5B98b9tYMu2wgitCmWKbLrsk7WdMf8ge+NNoyHMaj1JGnTr+lZqwIILa8KZ viz@Think-Viz
+```
+
+将输出复制下来，输出样例：
