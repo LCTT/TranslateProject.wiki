@@ -1,10 +1,10 @@
-# <img src="https://raw.githubusercontent.com/wiki/LCTT/TranslateProject/resources/lctt_logo.gif" alt="LCTT Logo" height="32" width="32"><strong> LCTT 操作实战手册</strong>
+# <img src="https://raw.githubusercontent.com/wiki/LCTT/TranslateProject/resources/lctt_logo.gif" alt="LCTT Logo" height="32" width="32"><strong> 实战篇：LCTT 操作指南</strong>
 
 ### 第零步：准备和注意
-在参考本实战手册进行翻译之前，你需要：
+在按照操作指南进行翻译之前，你需要：
 * 有一定的英语基础
 * 申请一个 GitHub 账号
-* 一个 Debian 分支的 Linux 发行版 
+* 一个 Debian 分支的 Linux 发行版（如 Deepin，Ubuntu, 或者Debian）
 * 一个文本编辑器（尽量带 markdown 语法高亮）
 
 注意：
