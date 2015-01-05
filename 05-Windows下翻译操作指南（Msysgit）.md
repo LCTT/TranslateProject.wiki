@@ -40,7 +40,7 @@ for example ，你要删除已经fork过的TranslateProject，那么操作如下
 到这里你之前fork的仓库就会被删除，现在再去[LCTT][2] 重新fork一下就好。
 
 -----
-接下来是在的你的本地与Msysgit有关的操作，首先[点这里下载Msysgit][1]，然后安装，安装过程很简单，这里略去。
+接下来是在的你的本地与Msysgit有关的操作，首先[点这里下载Msysgit][1]，如果下载链接被墙打不开，可以到QQ群共享中下载，目前（2015年1月）的最新版本为“Git-1.9.5-preview20141217.exe”。下载完后就是安装，安装过程很简单，这里略去。
 <pre>
 Msysgit是Git版本控制系统在Windows下的版本，在linux下也有个相同的工具，git gui。  
 为什么使用Msysgit而不是官方的Git：  
@@ -215,7 +215,7 @@ Windows：[Markdownpad2][9]，[mdcharm][4]，[Sublimetext][8]，[Node-webkit][10
 [tinyeyeser]:https://github.com/tinyeyeser
 [coolpigs]:https://github.com/coolpigs
 [hongchuntang]:https://github.com/hongchuntang
-[1]:https://code.google.com/p/msysgit/downloads/detail?name=Git-1.8.4-preview20130916.exe
+[1]:https://github.com/msysgit/msysgit/releases/download/Git-1.9.5-preview20141217/Git-1.9.5-preview20141217.exe
 [2]:https://github.com/LCTT/TranslateProject
 [3]:http://vitoinworld.farbox.com/
 [4]:http://www.mdcharm.com/
