@@ -1,8 +1,6 @@
-**本篇由于图床问题，导致图片不能显示，请有能力的同学重新制图补完。**
-
-本篇主要介绍在命令行(linux 或者 Git Bash)下如何使用 **git** 。
+> 本篇主要介绍在命令行(linux 或者 Git Bash)下如何使用 **git** 。
  
-**目录：（由于指南的篇幅过长，所以添加此目录，方便你理清思路）**
+**目录：（由于指南的篇幅过长，所以添加此目录，方便您理清思路）**
 <ol>
   <li>GIT的安装与配置
     <ul>
@@ -56,6 +54,7 @@
 
 	$su root
 	# yum -y install git
+    注：Fedora 22及以上版本使用#dnf -y install git
 
 基于Debian/Ubuntu的使用以下命令：
 
@@ -87,13 +86,11 @@
 
 要PR推送，首先，我们需要去[LCTT项目][6]把仓库Fork到自己的仓库里。  
 
-![](http://f.hiphotos.bdimg.com/album/s%3D1100%3Bq%3D90/sign=c30853f43887e9504617f76d20086832/d1160924ab18972ba10f5cfde4cd7b899e510acb.jpg)
+如下图所示，我们点击 **"Fork"** 按钮，如果一切顺利（当然这里一般不会出什么错），接下来fork成功后将跳转到fork过来的项目，这就完成了fork
 
-如上图所示，我们点击 **"Fork"** 按钮，接下来会让你选择Fork到哪。
+![](https://github.com/LCTT/wiki-images/blob/master/TranslateProject/06/001.png?raw=true)
 
-![](http://g.hiphotos.bdimg.com/album/s%3D1100%3Bq%3D90/sign=f8702231aeaf2eddd0f14de8bd203a98/79f0f736afc37931842cda1ee9c4b74543a91144.jpg)
-
-在这里我们选择有自己名字的仓库，如果一切顺利（当然这里一般不会出什么错），会跳转到自己仓库页面，这就完成了Fork。
+![](https://github.com/LCTT/wiki-images/blob/master/TranslateProject/06/002.png?raw=true)
 
 ###b. Clone你自己的仓库到本地
 ssh clone url:
@@ -109,7 +106,7 @@ http clone url：
 	$ git clone https://github.com/yourname/TranslateProject.git
 
 > 你所需要的url 来自 "fork完成后，你自己的TranslateProject项目页面",具体位置就是下面有标记的地方
-> ![](http://a.hiphotos.bdimg.com/album/s%3D1100%3Bq%3D90/sign=3b5a6cc260d9f2d3241120ee99dcb162/d009b3de9c82d1588c110a92820a19d8bc3e4205.jpg)
+> ![](https://github.com/LCTT/wiki-images/blob/master/TranslateProject/06/003.png?raw=true)
 
 ##3. 获取LCTT的更新
 > 建议在每次进行翻译之前，都重新获取LCTT的更新
@@ -168,32 +165,21 @@ http clone url：
 
 > （但是，如果你非要使用CLI工具进行PR操作，请访问 [Github command line tools](http://nodegh.io/)（网站的访问和工具的下载都需要翻墙）
 
-> 打开GitHub网页，点击自己的用户名。
+> 打开GitHub网页，选择我们已Fork的LCTT的项目。
 
-> ![](http://c.hiphotos.bdimg.com/album/s%3D1100%3Bq%3D90/sign=7e9101011f950a7b71354ac53ae159a8/48540923dd54564ea0c1be0eb1de9c82d1584f64.jpg)
+> ![](https://github.com/LCTT/wiki-images/blob/master/TranslateProject/06/004.png?raw=true)
 
-> 选择我们已Fork的LCTT的项目。
+> 然后点击这个 **“New pull request”** 按钮，注意是绿色这个。
 
-> ![](http://d.hiphotos.bdimg.com/album/s%3D1100%3Bq%3D90/sign=b2865615b11bb0518b24b729064ae1c5/e61190ef76c6a7efd5eaf211fffaaf51f3de663c.jpg)
+> ![](https://github.com/LCTT/wiki-images/blob/master/TranslateProject/06/005.png?raw=true)
 
-> 然后点击这个 **“Compare&review”** 按钮，注意是绿色这个。
+下面的截图中，有个重点不能错，在截图中标记1的是不能错的，如果顺序不对，会导致LCTT收不到你PR，但是如果你之前的操作都是正确的，这里也会是正确的，若要修改，点击即可。  
 
-> ![](http://f.hiphotos.bdimg.com/album/s%3D1100%3Bq%3D90/sign=0d9c06c1a5efce1bee2bcccb9f61c8af/8718367adab44aedb300fbd3b11c8701a18bfbbf.jpg)
+> ![](https://github.com/LCTT/wiki-images/blob/master/TranslateProject/06/006.png?raw=true)
 
-下面的截图中，有个重点不能错。
+> 进入下面截图所示网页，会要求你写提交原因或理由，一般在标题中写**“某某翻译中”** 或 **“翻译完成”** 等可描述你所做更改的文字加上文章名字,最后点击 **“Creat pull request”** ，如果成功则会自动跳转到相应页面
 
-> ![](http://h.hiphotos.bdimg.com/album/s%3D1100%3Bq%3D90/sign=a633cc39b33533faf1b6972f98e3c66e/908fa0ec08fa513d997c29e93f6d55fbb2fbd937.jpg)
-
-> 在截图中标记1的是不能错的，如果顺序不对，会导致LCTT收不到你PR，但是如果你之前的操作都是正确的，这里也会是正确的，若要修改，在这一行后面有个 **“Edit”** 按钮，点击进去即可。  
-
-> 点击截图中的标记2，会要求你写提交原因或理由，一般在标题中写**“某某翻译中”** 或 **“翻译完成”** 等可描述你所做更改的文字 ,最后点击 **“Send pull request”** 。
-
-> ![](http://e.hiphotos.bdimg.com/album/s%3D1100%3Bq%3D90/sign=279e8af5b0119313c343fbb1550837a6/7a899e510fb30f24367aa834ca95d143ad4b0320.jpg)
-
-> 如果想要查看是否成功PR，进入LCTT项目，点击侧边栏的 **“Pull Request”** ，点击进去后就能看到。
-
-> ![](http://g.hiphotos.bdimg.com/album/s%3D1100%3Bq%3D90/sign=c974e388a2ec08fa220017a669de061c/32fa828ba61ea8d3c3683333950a304e251f58ba.jpg)  
-> ![](http://h.hiphotos.bdimg.com/album/s%3D1100%3Bq%3D90/sign=64b0db703b12b31bc36cc928b6280d0b/e4dde71190ef76c6b0d2bc1c9f16fdfaaf516780.jpg)
+> ![](https://github.com/LCTT/wiki-images/blob/master/TranslateProject/06/007.png?raw=true)
 
 ###b. 对你的文章进行翻译吧。（喂，还不快去翻译？）
 ###c. 翻译完成
@@ -230,12 +216,11 @@ http clone url：
 
 到自己fork过的仓库里选择 **settting** ，然后选择 **Options** ==> **delete this repository** ，如图：
 
-![](http://d.hiphotos.bdimg.com/album/s%3D1600%3Bq%3D90/sign=5186912ce9c4b7453094b310ffcc2566/3801213fb80e7bec0f3414e42d2eb9389a506bcc.jpg)
+![](https://github.com/LCTT/wiki-images/blob/master/TranslateProject/06/008.png?raw=true)
 
-![](http://a.hiphotos.bdimg.com/album/s%3D1600%3Bq%3D90/sign=dcab1598c9ef7609380b9d991eed98bd/faedab64034f78f027698bf67b310a55b3191c50.jpg)
+![](https://github.com/LCTT/wiki-images/blob/master/TranslateProject/06/009.png?raw=true)
 
-
-![](http://d.hiphotos.bdimg.com/album/s%3D1600%3Bq%3D90/sign=81691eb2eb50352ab561210e6373c083/0824ab18972bd4078e60c2f879899e510fb3090b.jpg)
+![](https://github.com/LCTT/wiki-images/blob/master/TranslateProject/06/010.png?raw=true)
 
 到这里你之前fork的仓库就会被删除，现在再去[LCTT][6] 重新fork一下就好。
 
@@ -245,7 +230,7 @@ http clone url：
 
 初稿：[Vito][2] 
 
-修改：[Vic___][4] , [hongchuntang][5], [intermerlin][7]
+修改：[Vic___][4] , [hongchuntang][5], [intermerlin][7]，[itsang](http://github.com/itsang)
 
 [1]:https://github.com/LCTT/TranslateProject/wiki/05-Windows%E4%B8%8B%E7%9A%84Git%EF%BC%9AMsysgit%E6%93%8D%E4%BD%9C%E6%8C%87%E5%8D%97
 [2]:http://vitoinworld.farbox.com/
