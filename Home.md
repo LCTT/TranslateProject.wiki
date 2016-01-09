@@ -4,7 +4,7 @@
 
 谢谢各位维基贡献者，也欢迎大家进行补充修订。
 
-大家可以先阅读 [01 LCTT的组成](https://github.com/LCTT/TranslateProject/wiki/01-LCTT%E7%9A%84%E7%BB%84%E6%88%90)、[02 如何成为我们的成员](https://github.com/LCTT/TranslateProject/wiki/02-%E5%A6%82%E4%BD%95%E6%88%90%E4%B8%BA%E6%88%91%E4%BB%AC%E7%9A%84%E6%88%90%E5%91%98)。
+大家可以先阅读 [01 LCTT的组成角色](https://github.com/LCTT/TranslateProject/wiki/00-LCTT%E7%9A%84%E7%BB%84%E6%88%90%E8%A7%92%E8%89%B2)、[02 如何成为我们的成员](https://github.com/LCTT/TranslateProject/wiki/02-%E5%A6%82%E4%BD%95%E6%88%90%E4%B8%BA%E6%88%91%E4%BB%AC%E7%9A%84%E6%88%90%E5%91%98)。
 
 有了初步了解之后，您可以阅读[03 翻译流程](https://github.com/LCTT/TranslateProject/wiki/03-%E7%BF%BB%E8%AF%91%E6%B5%81%E7%A8%8B)来了解流程。
 
