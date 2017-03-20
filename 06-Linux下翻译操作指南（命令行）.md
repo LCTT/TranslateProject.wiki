@@ -48,8 +48,8 @@
   </li>
 </ol>
 
-##1. GIT的安装与配置
-###a. 安装Git
+## 1. GIT的安装与配置
+### a. 安装Git
 基于RHEL/Centos/Fedora的使用以下命令：
 
 	$su root
@@ -64,7 +64,7 @@
 
 	$ sudo pacman -S git
 
-###b. 配置用户名和邮箱
+### b. 配置用户名和邮箱
 
 	$ git config --global user.name "yourname"
 	$ git config --global user.email "youremail"
@@ -73,7 +73,7 @@
 
 > 最好与github注册邮箱保持一致
 
-##2. Fork TranslateProject项目
+## 2. Fork TranslateProject项目
 > 为什么要fork？
 
 > 作为一个项目贡献者，你是不可以直接修改LCTT/TranslateProject这个仓库中的内容的。所以你要fork这个项目，从而拥有一个自己的独立的仓库。
@@ -82,7 +82,7 @@
 
 > （其中的相关词汇，你会在后续介绍中，逐渐明白）
 
-###a. 进行Fork
+### a. 进行Fork
 
 要PR推送，首先，我们需要去[LCTT项目][6]把仓库Fork到自己的仓库里。  
 
@@ -92,7 +92,7 @@
 
 ![](https://github.com/LCTT/wiki-images/blob/master/TranslateProject/06/002.png?raw=true)
 
-###b. Clone你自己的仓库到本地
+### b. Clone你自己的仓库到本地
 ssh clone url:
 
 	$ git clone git@github.com:yourname/TranslateProject.git
@@ -108,13 +108,13 @@ http clone url：
 > 你所需要的url 来自 "fork完成后，你自己的TranslateProject项目页面",具体位置就是下面有标记的地方
 > ![](https://github.com/LCTT/wiki-images/blob/master/TranslateProject/06/003.png?raw=true)
 
-##3. 获取LCTT的更新
+## 3. 获取LCTT的更新
 > 建议在每次进行翻译之前，都重新获取LCTT的更新
 
 因为世界是不会因为我们的无知而停下脚步的，所以在你进行上述操作的时候，LCTT/TranslateProject这个主项目可能进行了更新。
 所以在开始翻译之前，我们最好获取LCTT的更新，使自己的电脑中仓库内容是和LCTT/TranslateProject同步的。
 
-###a. 为LCTT添加别名
+### a. 为LCTT添加别名
 
 > 这一步需要进入TranslateProject目录
 > Git Bash提示将会变色，linux命令行下没有变化
@@ -128,15 +128,15 @@ http clone url：
 	$ git fetch LCTT
 	$ git branch -av
 
-###b.获取LCTT的更新与合并###
+### b.获取LCTT的更新与合并###
 
 	$ git pull LCTT master
 
 > PS：克隆完后，所使用的url，系统会自动别名为origin，所以origin就是你的克隆url
 
-##4. 在自己的仓库中进行翻译工作
+## 4. 在自己的仓库中进行翻译工作
 
-###a. 对你想要翻译的文章进行标注，避免重复翻译
+### a. 对你想要翻译的文章进行标注，避免重复翻译
 > 1) 进入TranslateProject目录
 
 	$ cd TranslateProject/ #不管是对版本库做什么操作一定要先进入版本库的目录
@@ -181,8 +181,8 @@ http clone url：
 
 > ![](https://github.com/LCTT/wiki-images/blob/master/TranslateProject/06/007.png?raw=true)
 
-###b. 对你的文章进行翻译吧。（喂，还不快去翻译？）
-###c. 翻译完成
+### b. 对你的文章进行翻译吧。（喂，还不快去翻译？）
+### c. 翻译完成
 > 1) 翻译完成需要将文章从source目录移动到translated目录（source目录中不要保留文章的英文原始档案）
 
 	$ cd TranslateProject/
@@ -201,7 +201,7 @@ http clone url：
 
 > PR的发起步骤，和之前的介绍是相同的。
 
-##5. 一些问题的解决:
+## 5. 一些问题的解决:
 当然如果出现一些暂时无法解决的问题（比如：push的时候要求先pull，然后又无法pull；等等），这个时候有两个简单的解决方案：  
 <pre>
 1.重新clone  
