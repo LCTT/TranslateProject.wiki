@@ -7,19 +7,19 @@
 为了防止直接修改LCTT出现误操作导致的种种问题，现在改为pull request推送（以下及日常Q群中简称PR）
 </pre>
 
-###Fork
+### Fork
 
 要PR推送，首先，我们需要去[LCTT项目][2]把仓库Fork到自己的仓库里。  
 
-![](http://f.hiphotos.bdimg.com/album/s%3D1100%3Bq%3D90/sign=c30853f43887e9504617f76d20086832/d1160924ab18972ba10f5cfde4cd7b899e510acb.jpg)
+![](https://ooo.0o0.ooo/2017/03/20/58cf68522aa5b.png)
 
 如上图所示，我们点击 **"Fork"** 按钮，接下来会让你选择Fork到哪。
 
-![](http://g.hiphotos.bdimg.com/album/s%3D1100%3Bq%3D90/sign=f8702231aeaf2eddd0f14de8bd203a98/79f0f736afc37931842cda1ee9c4b74543a91144.jpg)
+![](https://ooo.0o0.ooo/2017/03/20/58cf6bb06df67.png)
 
 在这里我们选择有自己名字的仓库，如果一切顺利（当然这里一般不会出什么错），会跳转到自己仓库页面，这就完成了Fork。
 
-####重新Fork
+#### 重新Fork
 
 当然如果出现一些暂时无法解决的问题（such as，push的时候要求先pull，然后又无法pull等等），这个时候有两个简单的解决方案：  
 <pre>
@@ -32,12 +32,12 @@
 for example ，你要删除已经fork过的TranslateProject，那么操作如下：  
 到自己fork过的仓库里选择 **settting** ，然后选择 **Options** ==> **delete this repository** ，如图：
 
-![](http://d.hiphotos.bdimg.com/album/s%3D1600%3Bq%3D90/sign=5186912ce9c4b7453094b310ffcc2566/3801213fb80e7bec0f3414e42d2eb9389a506bcc.jpg)
+![](https://ooo.0o0.ooo/2017/03/20/58cf6c421ec24.png)
 
-![](http://a.hiphotos.bdimg.com/album/s%3D1600%3Bq%3D90/sign=dcab1598c9ef7609380b9d991eed98bd/faedab64034f78f027698bf67b310a55b3191c50.jpg)
+![](https://ooo.0o0.ooo/2017/03/20/58cf6c05c2b4b.png)
 
 
-![](http://d.hiphotos.bdimg.com/album/s%3D1600%3Bq%3D90/sign=81691eb2eb50352ab561210e6373c083/0824ab18972bd4078e60c2f879899e510fb3090b.jpg)
+![](https://ooo.0o0.ooo/2017/03/20/58cf6c05c97af.png)
 
 到这里你之前fork的仓库就会被删除，现在再去[LCTT][2] 重新fork一下就好。
 
@@ -51,7 +51,7 @@ Msysgit是Git版本控制系统在Windows下的版本，在linux下也有个相�
 3. 简单易使用
 </pre>
 
-###克隆仓库
+### 克隆仓库
 
 安装完成后，在开始菜单里打开 **Git GUI** ，你将会看到如图所示的界面：
 
@@ -74,7 +74,7 @@ Msysgit是Git版本控制系统在Windows下的版本，在linux下也有个相�
 
 ![](http://g.hiphotos.bdimg.com/album/s%3D1100%3Bq%3D90/sign=6efd79c4a5efce1bee2bcccb9f61c8af/8718367adab44aedd06184d6b11c8701a18bfbd1.jpg)
 
-###为LCTT仓库添加别名
+### 为LCTT仓库添加别名
 
 打开Git GUI，点击 **“远端（remote）”** --> **“Add”** 。  
 
@@ -105,7 +105,7 @@ Msysgit是Git版本控制系统在Windows下的版本，在linux下也有个相�
 
 ------
 
-###提交
+### 提交
 
 无论是申领或是翻译完成，当你完成修改后，如果打算提交，现在可以点击界面上的 **重新扫描** 。
 
@@ -127,7 +127,7 @@ Msysgit是Git版本控制系统在Windows下的版本，在linux下也有个相�
 
 ![](http://g.hiphotos.bdimg.com/album/s%3D1600%3Bq%3D90/sign=3783d0c9a344ad342abf8381e0923785/ac4bd11373f08202fc0fe31b49fbfbedab641b70.jpg)
 
-###上传到自己的仓库
+### 上传到自己的仓库
 
 点击Git GUI主界面里的 **“上传”** 。
 
@@ -144,7 +144,7 @@ Msysgit是Git版本控制系统在Windows下的版本，在linux下也有个相�
 
 这样，你的本地修改就同步到GitHub服务器上你自己的仓库里了。
 
-###获取LCTT的更新与合并
+### 获取LCTT的更新与合并
 
 第一次添加别名后会自动获取，以后再次获取时的操作步骤如下：
 
@@ -168,7 +168,7 @@ Msysgit是Git版本控制系统在Windows下的版本，在linux下也有个相�
 
 合并成功后，依然要上传到自己的仓库，所以，这里操作和之前的操作一样，就不再赘述了。
 
-###Pull Request
+### Pull Request
 
 在之前，我们可以直接向LCTT提交翻译后的文章，但是现在已经没有权限了，只有将翻译后的文章先提交的自己的仓库里，然后再PR。
 
