@@ -55,38 +55,38 @@ Msysgit是Git版本控制系统在Windows下的版本，在linux下也有个相�
 
 安装完成后，在开始菜单里打开 **Git GUI** ，你将会看到如图所示的界面：
 
-![](http://g.hiphotos.bdimg.com/album/s%3D1100%3Bq%3D90/sign=2b628e37e7dde711e3d247f797dff56a/3812b31bb051f81978183d78d8b44aed2e73e7c7.jpg)
+![](https://ooo.0o0.ooo/2017/03/20/58cf943dec5d7.png)
 
 这里选择 **克隆已有版本库** 。单击后会出现如图所示的界面：
   
-![](http://e.hiphotos.bdimg.com/album/s%3D1100%3Bq%3D90/sign=fecefed1552c11dfdad1bb22531759a1/9d82d158ccbf6c811c1d15dabe3eb13533fa40dd.jpg)
+![](https://ooo.0o0.ooo/2017/03/20/58cf943df1a44.png)
 
 在这里我们需要把刚才克隆好的仓库地址填入 **source location** ，然后在 **target directory** 里填入本地存放路径。
 
 在下图红圈处复制你的仓库地址。
 
-![](http://a.hiphotos.bdimg.com/album/s%3D1100%3Bq%3D90/sign=3b5a6cc260d9f2d3241120ee99dcb162/d009b3de9c82d1588c110a92820a19d8bc3e4205.jpg)
+![](https://ooo.0o0.ooo/2017/03/20/58cf943e94fa6.png)
 
 * 注意1 - 再次提醒！上图中复制仓库地址时，**要复制自己刚刚fork的仓库地址**，很多人这里不注意会复制了LCTT的地址,导致下面的步骤进行不下去。这里建议再次确认下复制出来的地址是否是`https://github.com/你的ID/TranslateProject.git`，重点是**你的ID**。
 * 注意2 - **本地存放路径里一定不要填入已存在的目录**，否则会报错,你可以这么写 `C:/User/Administrator/TranslateProject` ,TranslateProject前面可以是你喜欢的任意位置，不过建议存放在这里。
 
 如果确认以上没有任何问题，点击克隆按钮，稍等片刻，克隆完成后，你就可以看到如下图所示的界面：  
 
-![](http://g.hiphotos.bdimg.com/album/s%3D1100%3Bq%3D90/sign=6efd79c4a5efce1bee2bcccb9f61c8af/8718367adab44aedd06184d6b11c8701a18bfbd1.jpg)
+![](https://ooo.0o0.ooo/2017/03/20/58cf96255c682.png)
 
 ### 为LCTT仓库添加别名
 
 打开Git GUI，点击 **“远端（remote）”** --> **“Add”** 。  
 
-![](http://g.hiphotos.bdimg.com/album/s%3D1100%3Bq%3D90/sign=55b8e921cdfc1e17f9bf88307aa0cd72/55e736d12f2eb9388d4124c5d7628535e5dd6fdc.jpg)
+![](https://ooo.0o0.ooo/2017/03/20/58cf96c049e7f.png)
 
 点击后会打开如下界面，在里面填写你为LCTT仓库取的别名和LCTT仓库地址,其他的保持默认不变，然后点击 **Add** 。
 
-![](http://g.hiphotos.bdimg.com/album/s%3D1100%3Bq%3D90/sign=769c9c31adc3793179688228dbf48c34/a2cc7cd98d1001e9376d4a38ba0e7bec54e797b7.jpg)
+![](https://ooo.0o0.ooo/2017/03/20/58cf96c0610b5.png)
 
 如果成功，将看到以下提示。
 
-![](http://c.hiphotos.bdimg.com/album/s%3D1100%3Bq%3D90/sign=2d9a8223ba99a9013f355f372da5310a/35a85edf8db1cb137bfe6224df54564e92584b75.jpg)
+![](https://ooo.0o0.ooo/2017/03/20/58cf98042dcb5.png)
 
 <pre>
 这一步骤，实际就是添加了LCTT的源，方便以后每次开始翻译或者提交你的改动前，随时同步LCTT的改动到你的本地。
