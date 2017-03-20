@@ -111,13 +111,13 @@ Msysgit是Git版本控制系统在Windows下的版本，在linux下也有个相�
 
 使用 **Git GUI** 的重新扫描就能看到如下效果：
 
-![](http://a.hiphotos.bdimg.com/album/s%3D1100%3Bq%3D90/sign=1cd9216236a85edffe8cfa2279643252/b999a9014c086e06bd7d777900087bf40ad1cb2f.jpg)
+![](https://ooo.0o0.ooo/2017/03/20/58cfa25336143.png)
 
 > 这在你修改文章或移动文章后都会出现
 
 我们做的改动已经被识别出来了，接下来点击 **缓存改动** ，如图：  
 
-![](http://f.hiphotos.bdimg.com/album/s%3D1100%3Bq%3D90/sign=1d9de334adc3793179688228dbf48c34/a2cc7cd98d1001e95c6c353dba0e7bec54e797ab.jpg)
+![](https://ooo.0o0.ooo/2017/03/20/58cfa25353b10.png)
 
 这时候就要提交了，在提交描述中：
 如果是申领可以写`翻译中 by某某某`；
@@ -125,13 +125,13 @@ Msysgit是Git版本控制系统在Windows下的版本，在linux下也有个相�
 
 点击 **提交** 后就能完成提交，如图：
 
-![](http://g.hiphotos.bdimg.com/album/s%3D1600%3Bq%3D90/sign=3783d0c9a344ad342abf8381e0923785/ac4bd11373f08202fc0fe31b49fbfbedab641b70.jpg)
+![](https://ooo.0o0.ooo/2017/03/20/58cfa253982e2.png)
 
 ### 上传到自己的仓库
 
 点击Git GUI主界面里的 **“上传”** 。
 
-![](http://a.hiphotos.bdimg.com/album/s%3D1100%3Bq%3D90/sign=2078bc07b8a1cd1101b676218922f38d/f31fbe096b63f624b3c461348544ebf81a4ca368.jpg)
+![](https://ooo.0o0.ooo/2017/03/20/58cfa25395366.png)
 
 然后在弹出的窗口里输入你的GitHub的用户名和密码。
 
