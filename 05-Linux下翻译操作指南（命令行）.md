@@ -1,241 +1,246 @@
-> 本篇主要介绍在命令行(linux 或者 Git Bash)下如何使用 **git** 。
- 
-**目录：（由于指南的篇幅过长，所以添加此目录，方便您理清思路）**
-<ol>
-  <li>GIT的安装与配置
-    <ul>
-      <li>a.安装Git</li>
-      <li>b.配置用户名和邮箱</li>
-    </ul>
-  </li>
-  <li>Fork TranslateProject项目
-    <ul>
-      <li>a.进行Fork</li>
-      <li>b.Clone你自己的仓库到本地</li>
-    </ul>
-  </li>
-  <li>获取LCTT的更新
-    <ul>
-      <li>a.为LCTT添加别名</li>
-      <li>b.获取LCTT的更新与合并</li>
-    </ul>
-  </li>
-  <li>在自己的仓库中进行翻译工作
-    <ul>
-      <li>a.对你想要翻译的文章进行标注，避免重复翻译
-        <ul>
-          <li>1)进入TranslateProject目录</li>
-          <li>2)在你想翻译的文章开头进行署名</li>
-          <li>3)提交更改并推送到自己的仓库</li>
-          <li>4)发起Pull Request</li>
-        </ul>
-      </li>
-      <li>b.对你的文章进行翻译吧</li>
-      <li>c.翻译完成
-        <ul>
-          <li>1)将文章从source目录移动到translated目录</li>
-          <li>2)提交更改并推送到自己的仓库</li>
-          <li>3)发起Pull Request</li>          
-        </ul>
-      </li>
-    </ul>
-  </li>
-  <li>一些问题的解决
-    <ul>
-      <li>重新clone</li>
-      <li>重新fork</li>
-    </ul>
-  </li>
-</ol>
+**目录**
+> 提供此目录方便您快速理清整体思路
+* [1. Git 的安装与配置](#1-git-)
+  * [a. 安装 Git](#a--git)
+  * [b. 配置用户名和邮箱](#b-)
+* [2. Fork TranslateProjcet 项目](#2-fork-translateprojcet-)
+  * [a. 进行 Fork](#a--fork)
+  * [b. Clone 你的仓库到本地](#b-clone-)
+* [3. 获取 LCTT 的更新](#3--lctt-)
+  * [a. 为 LCTT 添加别名](#a--lctt-)
+  * [b. 获取 LCTT 更新并合并](#b--lctt-)
+* [4. 在自己的仓库中进行翻译工作](#4-)
+  * [a. 对你想要翻译的文章进行标注，避免重复翻译](#a-)
+  * [b. 对你的文章进行翻译吧。](#b-)
+  * [c. 翻译完成](#c-)
+* [5. 一些问题的解决](#5-)
 
-## 1. GIT的安装与配置
-### a. 安装Git
-基于RHEL/Centos/Fedora的使用以下命令：
 
-	$su root
-	# yum -y install git
-    注：Fedora 22及以上版本使用#dnf -y install git
 
-基于Debian/Ubuntu的使用以下命令：
+本篇主要介绍在命令行(linux 或者 Git Bash)下如何使用 **Git** 。
 
-	$ sudo apt-get install git
+> 下文中 $ 表示普通用户的输入提示符；# 表示 Root 用户的输入提示符
+>
+> 命令后的 # 表示对该命令
 
-基于Arch的使用以下命令：
+## 1. Git 的安装与配置
 
-	$ sudo pacman -S git
+### a. 安装 Git
+
+如果你的操作系统是 RHEL/CentOS/Fedora 等发行版，请使用如下命令来安装 git
+
+```bash
+$ su root
+# yum -y install git 
+```
+
+如果你的操作系统是 Fedora 且版本高于 22，请使用如下命令
+
+```bash
+$ su root
+# dnf -y install git
+```
+如果你的操作系统基于 ArchLinux ，请使用如下命令
+
+```bash
+$ sudo pacman -S git
+```
 
 ### b. 配置用户名和邮箱
 
-	$ git config --global user.name "yourname"
-	$ git config --global user.email "youremail"
+```
+$ git config --global user.name "yourname"
+$ git config --global user.email "youremail"
+```
 
-> --global是全局配置
+> `—global`是全局配置
 
-> 最好与github注册邮箱保持一致
+> 这里的邮箱最好与 Github 注册邮箱保持一致
 
-## 2. Fork TranslateProject项目
-> 为什么要fork？
+## 2. Fork TranslateProjcet 项目
 
-> 作为一个项目贡献者，你是不可以直接修改LCTT/TranslateProject这个仓库中的内容的。所以你要fork这个项目，从而拥有一个自己的独立的仓库。
-
-> 之后，你可以对自己的仓库进行修改、提交更新。然后在自己仓库的Github页面上提交PR，从而完成对项目的贡献。
-
+> **为什么要 Fork？**
+>
+> 作为一个项目贡献者，你是不可以直接修改 LCTT/TranslateProject 这个仓库中的内容的。所以你要 Fork 这个项目，从而拥有一个自己的独立的仓库。
+> 之后，你可以对自己的仓库进行修改、提交更新。然后在自己仓库的 Github 页面上提交 PR，从而完成对项目的贡献。
+>
 > （其中的相关词汇，你会在后续介绍中，逐渐明白）
 
-### a. 进行Fork
+### a. 进行 Fork
 
-要PR推送，首先，我们需要去[LCTT项目][6]把仓库Fork到自己的仓库里。  
+要 PR 推送，首先，我们需要去 [LCTT 项目](https://github.com/LCTT/TranslateProject)把仓库 Fork 到自己的仓库里。
 
-如下图所示，我们点击 **"Fork"** 按钮，如果一切顺利（当然这里一般不会出什么错），接下来fork成功后将跳转到fork过来的项目，这就完成了fork
+如下图所示，我们点击 **"Fork"** 按钮，如果一切顺利（当然这里一般不会出什么错），接下来 Fork 成功后将跳转到 Fork 过来的项目，这就完成了 Fork 。
 
-![](https://github.com/LCTT/wiki-images/blob/master/TranslateProject/06/001.png?raw=true)
+![Fork 项目](https://ws3.sinaimg.cn/large/006tNc79gy1fngft495kcj31kw0i9juh.jpg)
 
-![](https://github.com/LCTT/wiki-images/blob/master/TranslateProject/06/002.png?raw=true)
+![Fork 成功](https://ws2.sinaimg.cn/large/006tNc79gy1fngfn8ombuj31kw0k0whn.jpg)
 
-### b. Clone你自己的仓库到本地
-ssh clone url:
+### b. Clone 你的仓库到本地
 
-	$ git clone git@github.com:yourname/TranslateProject.git
+【推荐】使用 SSH URL 来 Clone 你的仓库
 
-> ssh 比 http模式更加安全和快速，但ssh需要配置SSH-key
+```bash
+$ git clone git@github.com:yourname/TranslateProject.git
+```
 
-> [生成和配置SSH-key][3]
+> SSH 比 HTTP 模式更加安全和快捷，但使用 SSH Clone 需要提前配置好你的 SSH-Key
+>
+> 具体可以参考 Github 官方教程：[生成并配置 SSH Key](https://help.github.com/articles/generating-ssh-keys)
 
-http clone url：
+或使用 HTTP URL 来 Clone 你的仓库
 
-	$ git clone https://github.com/yourname/TranslateProject.git
+ ```bash
+$ git clone https://github.com/yourname/TranslateProject.git
+ ```
 
-> 你所需要的url 来自 "fork完成后，你自己的TranslateProject项目页面",具体位置就是下面有标记的地方
-> ![](https://github.com/LCTT/wiki-images/blob/master/TranslateProject/06/003.png?raw=true)
+> **如何找到两种 URL？**
+>
+> 两种 URL 都可以在 Fork 完成后，你自己的 TranslateProject 项目页面中找到，具体可以参考下方的截图
+>
+> ![获取 URL](https://ws4.sinaimg.cn/large/006tNc79gy1fngfzbrul2j31kw0k0n1i.jpg)
 
-## 3. 获取LCTT的更新
-> 建议在每次进行翻译之前，都重新获取LCTT的更新
+## 3. 获取 LCTT 的更新
 
-因为世界是不会因为我们的无知而停下脚步的，所以在你进行上述操作的时候，LCTT/TranslateProject这个主项目可能进行了更新。
-所以在开始翻译之前，我们最好获取LCTT的更新，使自己的电脑中仓库内容是和LCTT/TranslateProject同步的。
+> 建议在每次翻译进行之前，都重新获取 LCTT 的更新
 
-### a. 为LCTT添加别名
+世界不会因我们的无知而停下脚步，所以，在你进行上述操作的时候，LCTT/TranslateProject 这个主项目可能进行了更新。所以在开始翻译之前，我们最好获取 LCTT 的更新，使自己的电脑中仓库内容是和 LCTT/TranslateProject 同步的。
 
-> 这一步需要进入TranslateProject目录
-> Git Bash提示将会变色，linux命令行下没有变化
+### a. 为 LCTT 添加别名
 
-	$ cd TranslateProject/
-	$ git remote add LCTT https://github.com/LCTT/TranslateProject.git  
+> 这一步需要进入你本地的 TranslateProject 目录。进入这个目录后，Git Bash 提示将会变色，Linux 命令行下则没有变化
 
-> 上述命令的LCTT部分是别名，别名可以任意填写
-> 之后可以用将这个分支fetch到本地，然后可以通过branch命令查看改动，有更新的话再合并。
+```
+$ cd TranslateProject/
+$ git remote add LCTT https://github.com/LCTT/TranslateProject.git  
+$ git branch -av
+```
 
-	$ git fetch LCTT
-	$ git branch -av
+> 上述命令中的 LCTT 是别名，别名可以任意填写，之后可以用将这个分支fetch到本地，然后可以通过 branch 命令查看改动，有更新的话再合并。
 
-### b.获取LCTT的更新与合并###
+### b. 获取 LCTT 更新并合并
 
-	$ git pull LCTT master
-
-> PS：克隆完后，所使用的url，系统会自动别名为origin，所以origin就是你的克隆url
+```bash
+$ git checkout master
+$ git fetch LCTT
+$ git reset --hard LCTT/master
+$ git push -f origin master
+```
 
 ## 4. 在自己的仓库中进行翻译工作
 
 ### a. 对你想要翻译的文章进行标注，避免重复翻译
-> 1) 进入TranslateProject目录
 
-	$ cd TranslateProject/ #不管是对版本库做什么操作一定要先进入版本库的目录
+1. 进入 TranslateProject 目录
 
-> 2) 在你想翻译的文章开头(一般是第一行)进行署名，说明此文章正在由你翻译，一般的格式是“【某某翻译中】”（或者使用英文"Your Github ID Translating")
+```Bash
+$ cd TranslateProject/ #不管是对版本库做什么操作一定要先进入版本库的目录
+```
 
-> 3) 提交更改并推送到自己的仓库
+2. 找到你要翻译文章，为该文章开启新的分支
 
-	$ git commit -am "YourGithubID translating"  #""内可以是任何可以说明你正在翻译此篇文章的内容，如"某某翻译中"
-	$ git push origin master
-	或
-	$ git add filename #注意：一定要进入TranslateProject目录后再做此操作
-	$ git commit -m "YourGithubID translating"  #""内可以是任何可以说明你正在翻译此篇文章的内容，如"某某翻译中"
-	$ git push origin master  
+ ```bash
+$ git branch translate-new master # 这里的 translate-new 是分支名，可以改成任何你自己喜欢的分支名
+$ git checkout translate-new 
+ ```
 
-> 建议选择第二个方式提交（为什么呢？因为这样可以明确的指定文件，不会造成提交其他无关文件的困扰）
+3. 找到你想翻译的文章，打开文件，在文件的头部(一般是第一行)进行署名，说明此文章正在由你翻译，一般的格式是“【某某翻译中】”（或者使用英文"Your Github ID Translating")
+4. 提交更改，并推送到自己的仓库
 
-> 注：在使用add添加文件到索引中时，如果文件名有空格，那么，有三种方式供你选择：  
-- 1.使用TAB键补全
-- 2.给文件名加上引号，如："a b c.md"
-- 3.使用转义符号"\"来转义如空格之类的字符，如：a\ b\ c.md
+```
+$ git add filename #注意：一定要进入TranslateProject目录后再做此操作;此处的 filename 是你要翻译的文章名
+$ git commit -m "YourGithubID translating"  #""内可以是任何可以说明你正在翻译此篇文章的内容，如"某某翻译中"
+$ git push origin translate-new  
+```
 
-> 4) 发起Pull Request（简称PR）
+> 注：在使用add添加文件到索引中时，如果文件名有空格，那么，有三种方式供你选择：
+>
+> 1. 使用TAB键补全
+> 2. 给文件名加上引号，如："a b c.md"
+> 3. 使用转义符号""来转义如空格之类的字符，如：a\ b\ c.md
+
+5. 发起  Pull Request 
 
 > 默认情况下，PR操作是无法使用CLI工具进行的，我们要回到网页上继续操作。
-
+>
 > （但是，如果你非要使用CLI工具进行PR操作，请访问 [Github command line tools](http://nodegh.io/)（网站的访问和工具的下载都需要翻墙）
 
-> 打开GitHub网页，选择我们已Fork的LCTT的项目。
+打开 GitHub 网页，选择我们已 Fork 的 LCTT 的项目。
 
-> ![](https://github.com/LCTT/wiki-images/blob/master/TranslateProject/06/004.png?raw=true)
+![找到项目](https://ws1.sinaimg.cn/large/006tNc79gy1fnghwlnfd8j31kw0rttcm.jpg)
 
-> 然后点击这个 **“New pull request”** 按钮，注意是绿色这个。
+进入到项目页面后，切换项目到我们刚刚创建的 **translate-new** 分支
 
-> ![](https://github.com/LCTT/wiki-images/blob/master/TranslateProject/06/005.png?raw=true)
+![](https://ws1.sinaimg.cn/large/006tNc79gy1fnghz5a60pj31kw0my0wf.jpg)
 
-下面的截图中，有个重点不能错，在截图中标记1的是不能错的，如果顺序不对，会导致LCTT收不到你PR，但是如果你之前的操作都是正确的，这里也会是正确的，若要修改，点击即可。  
+![](https://ws3.sinaimg.cn/large/006tNc79gy1fngi2dkpmwj31kw0iitby.jpg)
 
-> ![](https://github.com/LCTT/wiki-images/blob/master/TranslateProject/06/006.png?raw=true)
+下面的截图中，有个重点不能错，在截图中标记1的是不能错的，如果顺序不对，会导致LCTT收不到你PR，但是如果你之前的操作都是正确的，这里也会是正确的，若要修改，点击即可。
 
-> 进入下面截图所示网页，会要求你写提交原因或理由，一般在标题中写**“某某翻译中”** 或 **“翻译完成”** 等可描述你所做更改的文字加上文章名字,最后点击 **“Creat pull request”** ，如果成功则会自动跳转到相应页面
+![](https://ws3.sinaimg.cn/large/006tNc79gy1fngi92sby9j31kw0mddk9.jpg)
 
-> ![](https://github.com/LCTT/wiki-images/blob/master/TranslateProject/06/007.png?raw=true)
+你会进入如下所示页面，会要求你写提交原因或理由，一般在标题中写**“某某翻译中”** 或 **“翻译完成”** 等可描述你所做更改的文字加上文章名字,最后点击 **“Creat pull request”** ，如果成功则会自动跳转到相应页面。
+
+![](https://ws1.sinaimg.cn/large/006tNc79gy1fngiborjeaj31kw0pawib.jpg)
 
 ### b. 对你的文章进行翻译吧。（喂，还不快去翻译？）
+
 ### c. 翻译完成
-> 1) 翻译完成需要将文章从source目录移动到translated目录（source目录中不要保留文章的英文原始档案）
 
-	$ cd TranslateProject/
-	$ mv source/filename translated/
-	或
-	$ cp source/filename translated/
-	$ rm -fr source/filename
-> 2) 提交更改并推送到自己的仓库
+1. 翻译完成需要将文章从 source 目录移动到 translated 目录（ source 目录中不要保留文章的英文原始档案）
 
-    $ cd TranslateProject/  
-    $ git add -A  # 或 git add filename
-    $ git commit -am "translated"
-    $ git push origin master
+```bash
+$ cd TranslateProject/
+$ mv source/filename translated/
+或
+$ cp source/filename translated/
+$ rm -fr source/filename
+```
 
-> 3) 发起Pull Request（简称PR）
+2. 提交更改并推送到自己的仓库
 
-> PR的发起步骤，和之前的介绍是相同的。
+```bash
+$ cd TranslateProject/  
+$ git add -A  # 或 git add filename
+$ git commit -am "translated"
+$ git push origin translate-new 
+```
 
-## 5. 一些问题的解决:
-当然如果出现一些暂时无法解决的问题（比如：push的时候要求先pull，然后又无法pull；等等），这个时候有两个简单的解决方案：  
-<pre>
-1.重新clone  
-2.重新fork
-</pre>  
+3. 发起 Pull Request（简称 PR ）
 
-重新clone，就是把 **本地的TranslateProject删除** ，然后再clone一次。但是不是每次重新clone都能解决问题。
+PR 的发起步骤，和之前的介绍是相同的。
 
-所以就有了重新fork，步骤如下：
+## 5. 一些问题的解决
 
-例如 ，你要删除已经fork过的TranslateProject，那么操作如下：  
+当然如果出现一些暂时无法解决的问题（比如：push 的时候要求先 pull ，然后又无法 pull ；等等），这个时候有两个简单的解决方案：
 
-到自己fork过的仓库里选择 **settting** ，然后选择 **Options** ==> **delete this repository** ，如图：
+1. 重新 Clone 
+2. 重新 Fork
 
-![](https://github.com/LCTT/wiki-images/blob/master/TranslateProject/06/008.png?raw=true)
+重新 Clone ，就是把 **本地的 TranslateProject 删除** ，然后再 Clone 一次。但是不是每次重新 Clone 都能解决问题。
 
-![](https://github.com/LCTT/wiki-images/blob/master/TranslateProject/06/009.png?raw=true)
+所以就有了重新 Fork ，步骤如下：
 
-![](https://github.com/LCTT/wiki-images/blob/master/TranslateProject/06/010.png?raw=true)
+例如 ，你要删除已经 Fork 过的 TranslateProject ，那么操作如下：
 
-到这里你之前fork的仓库就会被删除，现在再去[LCTT][6] 重新fork一下就好。
+到自己 Fork 过的仓库里选择 **Setttings** ，然后选择 **Options** ==> **delete this repository** ，如图：
 
-关于Git命令行工具使用的说明就到这里，感谢阅读！
+![](https://ws3.sinaimg.cn/large/006tNc79gy1fngigf6aevj31kw08hmy6.jpg)
 
-之后我会整理一些git命令发上来，敬请期待！（这是Vito说的哦）
+![](https://ws2.sinaimg.cn/large/006tKfTcgy1fngiikn2ntj31kw0m7wgp.jpg)
 
-初稿：[Vito][2] 
+点击 **Delete This Repository** 
 
-修改：[Vic___][4] , [hongchuntang][5], [intermerlin][7]，[itsang](http://github.com/itsang)
+![](https://ws2.sinaimg.cn/large/006tKfTcgy1fngijt2tw5j31ca0kuwgf.jpg)
 
-[1]:https://github.com/LCTT/TranslateProject/wiki/05-Windows%E4%B8%8B%E7%9A%84Git%EF%BC%9AMsysgit%E6%93%8D%E4%BD%9C%E6%8C%87%E5%8D%97
-[2]:http://vitoinworld.farbox.com/
-[3]:https://help.github.com/articles/generating-ssh-keys
-[4]:http://www.vicyu.net/
-[5]:https://github.com/hongchuntang
-[6]:https://github.com/LCTT/TranslateProject
-[7]:https://github.com/intermerlin
+到这里你之前 Fork 的仓库就会被删除，现在再去[LCTT](https://github.com/LCTT/TranslateProject) 重新 Fork 一下就好。
+
+关于 Git 命令行工具使用的说明就到这里，感谢阅读！
+
+----
+
+初稿原本：[Vito](http://vitoinworld.farbox.com/)
+
+初稿修改：[Vic___](http://www.vicyu.net/) , [hongchuntang](https://github.com/hongchuntang), [intermerlin](https://github.com/intermerlin)，[itsang](http://github.com/itsang)
+
+次稿原本：[Vizv](https://github.com/vizv), [bestony](https://github.com/bestony)
