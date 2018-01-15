@@ -72,9 +72,9 @@ $ git config --global user.email "youremail"
 
 如下图所示，我们点击 **"Fork"** 按钮，如果一切顺利（当然这里一般不会出什么错），接下来 Fork 成功后将跳转到 Fork 过来的项目，这就完成了 Fork 。
 
-![Fork 项目](https://ws3.sinaimg.cn/large/006tNc79gy1fngft495kcj31kw0i9juh.jpg)
+![Fork 项目](https://github.com/LCTT/wiki-images/raw/master/TranslateProject/05/1-fork-project.jpg)
 
-![Fork 成功](https://ws2.sinaimg.cn/large/006tNc79gy1fngfn8ombuj31kw0k0whn.jpg)
+![Fork 成功](https://github.com/LCTT/wiki-images/raw/master/TranslateProject/05/2-enter-your-own-project.jpg)
 
 ### b. Clone 你的仓库到本地
 
@@ -98,7 +98,7 @@ $ git clone https://github.com/yourname/TranslateProject.git
 >
 > 两种 URL 都可以在 Fork 完成后，你自己的 TranslateProject 项目页面中找到，具体可以参考下方的截图
 >
-> ![获取 URL](https://ws4.sinaimg.cn/large/006tNc79gy1fngfzbrul2j31kw0k0n1i.jpg)
+> ![获取 URL](https://github.com/LCTT/wiki-images/raw/master/TranslateProject/05/3-get-fork-url.jpg)
 
 ## 3. 获取 LCTT 的更新
 
@@ -167,21 +167,21 @@ $ git push origin translate-new
 
 打开 GitHub 网页，选择我们已 Fork 的 LCTT 的项目。
 
-![找到项目](https://ws1.sinaimg.cn/large/006tNc79gy1fnghwlnfd8j31kw0rttcm.jpg)
+![找到项目](https://github.com/LCTT/wiki-images/raw/master/TranslateProject/05/4-enter-your-own-project-from-index.jpg)
 
 进入到项目页面后，切换项目到我们刚刚创建的 **translate-new** 分支
 
-![](https://ws1.sinaimg.cn/large/006tNc79gy1fnghz5a60pj31kw0my0wf.jpg)
+![](https://github.com/LCTT/wiki-images/raw/master/TranslateProject/05/5-switch-branch.jpg)
 
-![](https://ws3.sinaimg.cn/large/006tNc79gy1fngi2dkpmwj31kw0iitby.jpg)
+![](https://github.com/LCTT/wiki-images/raw/master/TranslateProject/05/6-make-new-pull-request.jpg)
 
 下面的截图中，有个重点不能错，在截图中标记1的是不能错的，如果顺序不对，会导致LCTT收不到你PR，但是如果你之前的操作都是正确的，这里也会是正确的，若要修改，点击即可。
 
-![](https://ws3.sinaimg.cn/large/006tNc79gy1fngi92sby9j31kw0mddk9.jpg)
+![](https://github.com/LCTT/wiki-images/raw/master/TranslateProject/05/7-compare-file-changes.jpg)
 
 你会进入如下所示页面，会要求你写提交原因或理由，一般在标题中写**“某某翻译中”** 或 **“翻译完成”** 等可描述你所做更改的文字加上文章名字,最后点击 **“Creat pull request”** ，如果成功则会自动跳转到相应页面。
 
-![](https://ws1.sinaimg.cn/large/006tNc79gy1fngiborjeaj31kw0pawib.jpg)
+![](https://github.com/LCTT/wiki-images/raw/master/TranslateProject/05/8-open-a-pull-request.jpg)
 
 ### b. 对你的文章进行翻译吧。（喂，还不快去翻译？）
 
@@ -225,13 +225,13 @@ PR 的发起步骤，和之前的介绍是相同的。
 
 到自己 Fork 过的仓库里选择 **Setttings** ，然后选择 **Options** ==> **delete this repository** ，如图：
 
-![](https://ws3.sinaimg.cn/large/006tNc79gy1fngigf6aevj31kw08hmy6.jpg)
+![](https://github.com/LCTT/wiki-images/raw/master/TranslateProject/05/9-enter-settings.jpg)
 
-![](https://ws2.sinaimg.cn/large/006tKfTcgy1fngiikn2ntj31kw0m7wgp.jpg)
+![](https://github.com/LCTT/wiki-images/raw/master/TranslateProject/05/10-find-the-delete-button.jpg)
 
 点击 **Delete This Repository** 
 
-![](https://ws2.sinaimg.cn/large/006tKfTcgy1fngijt2tw5j31ca0kuwgf.jpg)
+![](https://github.com/LCTT/wiki-images/blob/master/TranslateProject/05/11-confirm-delete.jpg)
 
 到这里你之前 Fork 的仓库就会被删除，现在再去[LCTT](https://github.com/LCTT/TranslateProject) 重新 Fork 一下就好。
 
