@@ -81,7 +81,7 @@ $ git config --global user.email "youremail"
 【推荐】使用 SSH URL 来 Clone 你的仓库
 
 ```bash
-$ git clone git@github.com:yourname/TranslateProject.git
+$ git clone --depth=1 git@github.com:yourname/TranslateProject.git
 ```
 
 > SSH 比 HTTP 模式更加安全和快捷，但使用 SSH Clone 需要提前配置好你的 SSH-Key
